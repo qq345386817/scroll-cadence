@@ -74,12 +74,15 @@ for (const { id } of config.locales) {
       });
       assert(!schema['@graph'].some(item=>item['@type']==='SoftwareApplication' && item.operatingSystem?.includes('macOS') && item.downloadUrl===release.iOS.appStoreURL));
     }
-    for (const href of [...html.matchAll(/(?:href|src)="(\/[^"#]*)/g)].map(m => m[1])) {
+    for (const href of [...html.matchAll(/(?:href|src|srcset)="(\/[^"#]*)/g)].map(m => m[1])) {
       let target = new URL('dist' + href, root);
       if (href.endsWith('/')) target = new URL('index.html', target);
       assert((await stat(target)).isFile(), href);
     }
-    assert.equal((html.match(/(?:href|src)="\/assets\/[^"/]+\.[a-f0-9]{12}\.(?:css|js)"/g) || []).length, 4);
+    assert.equal((html.match(/(?:href|src)="\/assets\/[^"/]+\.[a-f0-9]{12}\.(?:css|js)"/g) || []).length, page ? 3 : 6);
+    assert.equal(html.includes('id="translations"'), !page);
+    assert(html.includes('class="skip-link"'));
+    if (page === 'help/') for (const key of ['chrome', 'edge']) assert(html.includes(release[key].storeURL));
   }
   assert.equal(descriptions.size, 3, `Distinct home, help and privacy descriptions: ${id}`);
 }
@@ -104,5 +107,6 @@ for (const file of await readdir(new URL('public/', root))) {
 }
 assert.deepEqual(await readdir(new URL('dist/downloads/', root)), [release.macOS.dmg.split('/').pop()], 'Publish only the configured DMG');
 const dmg = await readFile(new URL('dist' + release.macOS.dmg, root));
+assert.equal(dmg.byteLength, release.macOS.bytes, 'Displayed DMG size matches the download');
 assert.equal(createHash('sha256').update(dmg).digest('hex'), release.macOS.sha256, 'Download matches the published checksum');
 console.log('Verified 33 localized pages, absolute reciprocal hreflang, canonical URLs, unique descriptions, structured data, FAQ, hashed assets, sitemap, robots, verification files, optional llms index and DMG checksum.');

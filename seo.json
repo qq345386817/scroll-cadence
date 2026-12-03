@@ -9,8 +9,7 @@
     "iosDownload": "Get the free iPhone & iPad app",
     "iosAvailable": "iPhone and iPad: free on the App Store, version {version}.",
     "iosReview": "iOS {version} update is awaiting App Store review.",
-    "macReview": "Mac Safari {version} is awaiting Mac App Store review.",
-    "chromeStatus": "Chrome supports manual installation."
+    "macReview": "Mac Safari {version} is awaiting Mac App Store review."
   },
   "zh-Hans": {
     "title": "ScrollCadence — Safari、macOS 与 Chrome 自动滚动",
@@ -22,8 +21,7 @@
     "iosDownload": "获取免费的 iPhone 与 iPad 版",
     "iosAvailable": "iPhone 与 iPad 版已在 App Store 免费上架，当前版本 {version}。",
     "iosReview": "iOS {version} 更新正在等待 App Store 审核。",
-    "macReview": "Mac Safari {version} 正在等待 Mac App Store 审核。",
-    "chromeStatus": "Chrome 支持手动安装。"
+    "macReview": "Mac Safari {version} 正在等待 Mac App Store 审核。"
   },
   "zh-Hant": {
     "title": "ScrollCadence — Safari、macOS 與 Chrome 自動捲動",
@@ -35,8 +33,7 @@
     "iosDownload": "取得免費的 iPhone 與 iPad 版",
     "iosAvailable": "iPhone 與 iPad 版已於 App Store 免費上架，目前版本 {version}。",
     "iosReview": "iOS {version} 更新正在等待 App Store 審核。",
-    "macReview": "Mac Safari {version} 正在等待 Mac App Store 審核。",
-    "chromeStatus": "Chrome 支援手動安裝。"
+    "macReview": "Mac Safari {version} 正在等待 Mac App Store 審核。"
   },
   "es": {
     "title": "ScrollCadence — Scroll automático: Safari, macOS y Chrome",
@@ -48,8 +45,7 @@
     "iosDownload": "Obtén la app gratis para iPhone y iPad",
     "iosAvailable": "iPhone y iPad: gratis en el App Store, versión {version}.",
     "iosReview": "La actualización iOS {version} está pendiente de revisión en el App Store.",
-    "macReview": "Safari para Mac {version} está pendiente de revisión en el Mac App Store.",
-    "chromeStatus": "Chrome admite la instalación manual."
+    "macReview": "Safari para Mac {version} está pendiente de revisión en el Mac App Store."
   },
   "ja": {
     "title": "ScrollCadence — Safari・macOS・Chromeの自動スクロール",
@@ -61,8 +57,7 @@
     "iosDownload": "iPhone・iPad用の無料アプリを入手",
     "iosAvailable": "iPhone・iPad版はApp Storeで無料配信中です。現在のバージョン：{version}。",
     "iosReview": "iOS {version}のアップデートはApp Storeの審査待ちです。",
-    "macReview": "Mac Safari {version}はMac App Storeの審査待ちです。",
-    "chromeStatus": "Chrome版は手動でインストールできます。"
+    "macReview": "Mac Safari {version}はMac App Storeの審査待ちです。"
   },
   "ko": {
     "title": "ScrollCadence — Safari·macOS·Chrome 자동 스크롤",
@@ -74,8 +69,7 @@
     "iosDownload": "iPhone 및 iPad용 무료 앱 받기",
     "iosAvailable": "iPhone 및 iPad: App Store에서 무료로 제공됩니다. 현재 버전: {version}.",
     "iosReview": "iOS {version} 업데이트는 App Store 심사를 기다리고 있습니다.",
-    "macReview": "Mac Safari {version}은 Mac App Store 심사를 기다리고 있습니다.",
-    "chromeStatus": "Chrome은 수동 설치를 지원합니다."
+    "macReview": "Mac Safari {version}은 Mac App Store 심사를 기다리고 있습니다."
   },
   "fr": {
     "title": "ScrollCadence — Défilement auto : Safari, macOS et Chrome",
@@ -87,8 +81,7 @@
     "iosDownload": "Obtenir l’app gratuite pour iPhone et iPad",
     "iosAvailable": "iPhone et iPad : gratuit sur l’App Store, version {version}.",
     "iosReview": "La mise à jour iOS {version} est en attente de validation sur l’App Store.",
-    "macReview": "Safari pour Mac {version} est en attente de validation sur le Mac App Store.",
-    "chromeStatus": "Chrome permet l’installation manuelle."
+    "macReview": "Safari pour Mac {version} est en attente de validation sur le Mac App Store."
   },
   "de": {
     "title": "ScrollCadence — Auto-Scroll für Safari, macOS und Chrome",
@@ -100,8 +93,7 @@
     "iosDownload": "Kostenlose App für iPhone und iPad laden",
     "iosAvailable": "iPhone und iPad: kostenlos im App Store, Version {version}.",
     "iosReview": "Das Update iOS {version} wartet auf die App-Store-Prüfung.",
-    "macReview": "Mac Safari {version} wartet auf die Prüfung im Mac App Store.",
-    "chromeStatus": "Chrome unterstützt die manuelle Installation."
+    "macReview": "Mac Safari {version} wartet auf die Prüfung im Mac App Store."
   },
   "ar": {
     "title": "ScrollCadence — تمرير تلقائي لسفاري وmacOS وChrome",
@@ -113,8 +105,7 @@
     "iosDownload": "تنزيل التطبيق المجاني لـ iPhone وiPad",
     "iosAvailable": "على iPhone وiPad: الإصدار {version} مجاني في App Store.",
     "iosReview": "تحديث iOS بالإصدار {version} في انتظار مراجعة App Store.",
-    "macReview": "إصدار سفاري {version} على Mac في انتظار مراجعة Mac App Store.",
-    "chromeStatus": "يدعم Chrome التثبيت اليدوي."
+    "macReview": "إصدار سفاري {version} على Mac في انتظار مراجعة Mac App Store."
   },
   "hi": {
     "title": "ScrollCadence — Safari, macOS और Chrome पर ऑटो स्क्रोल",
@@ -126,8 +117,7 @@
     "iosDownload": "iPhone और iPad के लिए मुफ़्त ऐप लें",
     "iosAvailable": "iPhone और iPad के लिए App Store पर मुफ़्त, संस्करण {version}।",
     "iosReview": "iOS {version} अपडेट App Store की समीक्षा की प्रतीक्षा में है।",
-    "macReview": "Mac के लिए Safari {version} की Mac App Store समीक्षा बाकी है।",
-    "chromeStatus": "Chrome में मैन्युअल इंस्टॉलेशन उपलब्ध है।"
+    "macReview": "Mac के लिए Safari {version} की Mac App Store समीक्षा बाकी है।"
   },
   "ru": {
     "title": "ScrollCadence — автопрокрутка для Safari, macOS и Chrome",
@@ -139,7 +129,6 @@
     "iosDownload": "Скачать бесплатно для iPhone и iPad",
     "iosAvailable": "Для iPhone и iPad: версия {version} бесплатно в App Store.",
     "iosReview": "Обновление {version} для iOS ожидает проверки в App Store.",
-    "macReview": "Версия {version} для Safari на Mac ожидает проверки в Mac App Store.",
-    "chromeStatus": "В Chrome доступна ручная установка."
+    "macReview": "Версия {version} для Safari на Mac ожидает проверки в Mac App Store."
   }
 }

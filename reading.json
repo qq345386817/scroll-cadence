@@ -1,25 +1,90 @@
 {
-  "en-US": ["From the top of the dune, the footpath is just a thin line in the grass. It disappears behind a ridge, then comes into view again a little closer to the water.", "The tide has left a dark seam on the sand. A small shorebird follows it, stopping each time a wave draws back.", "Further along the coast, the wind has combed the sand into fine, even ridges. By evening a new set of footprints will cross them."],
-  "zh-Hans": ["从沙丘顶上望去，小径是草丛间细细的一条线。它绕到坡后消失了一会儿，再出现时，离海又近了一些。", "退潮在沙上留下一道深色的痕迹。一只小小的滨鸟沿着它往前走，每当浪花退去，便停下脚步。", "沿岸再走一段，风把细沙梳成了一排排浅纹。等到傍晚，这里又会多出一串穿过沙纹的脚印。"],
-  "zh-Hant": ["從沙丘頂上望去，小徑是草叢間細細的一條線。它繞到坡後消失了一會兒，再出現時，離海又近了一些。", "退潮在沙上留下一道深色的痕跡。一隻小小的濱鳥沿著它往前走，每當浪花退去，便停下腳步。", "沿岸再走一段，風把細沙梳成了一排排淺紋。到了傍晚，這裡又會多出一串穿過沙紋的腳印。"],
-  "es": ["Desde lo alto de la duna, el sendero apenas se distingue entre la hierba. Desaparece detrás de una loma y vuelve a asomar un poco más cerca del agua.", "La marea ha dejado una franja oscura en la arena. Un ave pequeña la recorre y se detiene cada vez que se retira una ola.", "Más allá, el viento ha peinado la arena en hileras finas. Al caer la tarde, una nueva hilera de huellas las cruzará."],
-  "ja": ["砂丘の上から見ると、小道は草の間を縫う細い線に見える。尾根の向こうにいったん隠れ、少し海に近づいたところで、また姿を現す。", "引き潮が砂に黒っぽい筋を残した。一羽の小さな浜鳥がその筋をたどり、波が引くたびに立ち止まる。", "海岸をもう少し進むと、風が砂を細い畝に整えていた。夕方には、そこを横切る新しい足跡がつくだろう。"],
-  "ko": ["모래언덕 위에서 내려다보면 오솔길은 풀 사이로 난 가느다란 선처럼 보인다. 능선 뒤로 잠시 사라졌던 길은 바다에 조금 더 가까워진 곳에서 다시 모습을 드러낸다.", "썰물이 모래 위에 짙은 선을 남겼다. 작은 물떼새 한 마리가 그 선을 따라 걷다가 파도가 물러갈 때마다 잠시 걸음을 멈춘다.", "해안을 따라 조금 더 가면 바람이 모래를 빗질하듯 고운 이랑을 만들어 놓았다. 저녁 무렵이면 새로운 발자국이 그 위를 가로지를 것이다."],
-  "fr": ["Du haut de la dune, le sentier trace une ligne fine dans les herbes. Il disparaît derrière une crête, puis réapparaît un peu plus près de l’eau.", "La marée a laissé un ruban sombre sur le sable. Un petit oiseau le longe et s’arrête chaque fois que la vague se retire.", "Plus loin, le vent a peigné le sable en fins sillons réguliers. Ce soir, une nouvelle piste de pas les traversera."],
-  "de": ["Von der Düne aus ist der Pfad nur ein schmaler Strich im Gras. Hinter einem Kamm verschwindet er und taucht etwas näher am Wasser wieder auf.", "Die Ebbe hat einen dunklen Saum im Sand hinterlassen. Ein kleiner Strandvogel folgt ihm und hält jedes Mal inne, wenn eine Welle zurückweicht.", "Weiter an der Küste hat der Wind den Sand in feine Rillen gekämmt. Bis zum Abend wird eine neue Spur von Fußabdrücken darüberführen."],
+  "en-US": [
+    "From the top of the dune, the footpath is just a thin line in the grass. It disappears behind a ridge, then comes into view again a little closer to the water.",
+    "The tide has left a dark seam on the sand. A small shorebird follows it, stopping each time a wave draws back.",
+    "Further along the coast, the wind has combed the sand into fine, even ridges. By evening a new set of footprints will cross them.",
+    "At the bend, two planks cross a shallow pool. The older plank has turned silver from years of salt and sun. The water between them is so still that every cloud passes across it whole.",
+    "Beyond the pool, small pink flowers shelter between the stones. I stop to shake the sand from my shoes. For the first time that morning I can hear the low sound of waves behind the dune.",
+    "At the last bend an empty bench faces the sea. From there the headland looks a little darker than the clouds. As the light changes, the path that was barely visible from the dune suddenly comes into focus."
+  ],
+  "zh-Hans": [
+    "从沙丘顶上望去，小径是草丛间细细的一条线。它绕到坡后消失了一会儿，再出现时，离海又近了一些。",
+    "退潮在沙上留下一道深色的痕迹。一只小小的滨鸟沿着它往前走，每当浪花退去，便停下脚步。",
+    "沿岸再走一段，风把细沙梳成了一排排浅纹。等到傍晚，这里又会多出一串穿过沙纹的脚印。",
+    "转弯处，两块木板搭在浅水上。旧木板经过多年的日晒和海水侵蚀，已经泛出银灰色。木板之间水面平静，清清楚楚地映出飘过的云。",
+    "水洼过去，几朵粉色小花藏在石头之间。我停下来抖掉鞋里的沙，这才第一次听清沙丘后面低沉的浪声。",
+    "最后一个拐弯处有一张面朝大海的空长椅。从那里望去，岬角比云层稍暗。天光一变，那条从沙丘上看几乎看不见的小路忽然清晰起来。"
+  ],
+  "zh-Hant": [
+    "從沙丘頂上望去，小徑是草叢間細細的一條線。它繞到坡後消失了一會兒，再出現時，離海又近了一些。",
+    "退潮在沙上留下一道深色的痕跡。一隻小小的濱鳥沿著它往前走，每當浪花退去，便停下腳步。",
+    "沿岸再走一段，風把細沙梳成了一排排淺紋。到了傍晚，這裡又會多出一串穿過沙紋的腳印。",
+    "轉彎處，兩塊木板搭在淺水上。舊木板經過多年的日曬和海水侵蝕，已經泛出銀灰色。木板之間水面平靜，清清楚楚地映出飄過的雲。",
+    "水窪過去，幾朵粉色小花藏在石頭之間。我停下來抖掉鞋裡的沙，這才第一次聽清沙丘後面低沉的浪聲。",
+    "最後一個轉彎處有一張面朝大海的空長椅。從那裡望去，岬角比雲層稍暗。天光一變，那條從沙丘上看幾乎看不見的小路忽然清晰起來。"
+  ],
+  "es": [
+    "Desde lo alto de la duna, el sendero apenas se distingue entre la hierba. Desaparece detrás de una loma y vuelve a asomar un poco más cerca del agua.",
+    "La marea ha dejado una franja oscura en la arena. Un ave pequeña la recorre y se detiene cada vez que se retira una ola.",
+    "Más allá, el viento ha peinado la arena en hileras finas. Al caer la tarde, una nueva hilera de huellas las cruzará.",
+    "En la curva, dos tablas cruzan una charca. La más vieja se ha vuelto plateada con el salitre y el sol. Entre las tablas, cada nube que pasa se refleja entera.",
+    "Más allá de la charca crecen flores rosadas entre las piedras. Me detengo a vaciar la arena de los zapatos y por primera vez esa mañana oigo las olas tras la duna.",
+    "En la última curva hay un banco vacío frente al mar. Desde allí, el cabo se ve más oscuro que las nubes. Al cambiar la luz, el camino apenas visible desde la duna se distingue con claridad."
+  ],
+  "ja": [
+    "砂丘の上から見ると、小道は草の間を縫う細い線に見える。尾根の向こうにいったん隠れ、少し海に近づいたところで、また姿を現す。",
+    "引き潮が砂に黒っぽい筋を残した。一羽の小さな浜鳥がその筋をたどり、波が引くたびに立ち止まる。",
+    "海岸をもう少し進むと、風が砂を細い畝に整えていた。夕方には、そこを横切る新しい足跡がつくだろう。",
+    "曲がり角では浅い水たまりに二枚の板が渡してある。古いほうの板は長い間潮風と日差しにさらされて銀色になっている。静かな水面は通り過ぎる雲の形をそのまま映し出す。",
+    "水たまりを過ぎると、石の間に小さな桃色の花が咲いている。靴から砂を落とそうと立ち止まると、その朝初めて丘の向こうの波の音が聞こえた。",
+    "最後の曲がり角には海を向いた空のベンチがある。そこから見る岬は雲より少し暗い。光が変わると、砂丘からかすかに見えた小道が急にはっきりした。"
+  ],
+  "ko": [
+    "모래언덕 위에서 내려다보면 오솔길은 풀 사이로 난 가느다란 선처럼 보인다. 능선 뒤로 잠시 사라졌던 길은 바다에 조금 더 가까워진 곳에서 다시 모습을 드러낸다.",
+    "썰물이 모래 위에 짙은 선을 남겼다. 작은 물떼새 한 마리가 그 선을 따라 걷다가 파도가 물러갈 때마다 잠시 걸음을 멈춘다.",
+    "해안을 따라 조금 더 가면 바람이 모래를 빗질하듯 고운 이랑을 만들어 놓았다. 저녁 무렵이면 새로운 발자국이 그 위를 가로지를 것이다.",
+    "모퉁이에는 얕은 물웅덩이 위로 널빤지 두 장이 놓여 있다. 오래된 쪽은 햇빛과 소금기에 바래 은빛이 돌았다. 널빤지 사이에는 지나가는 구름이 온전히 비친다.",
+    "물웅덩이를 지나니 돌 사이에 작은 분홍 꽃이 피어 있다. 신발 속 모래를 털려고 걸음을 멈추자 모래언덕 뒤의 낮은 파도 소리가 그날 아침 처음으로 들린다.",
+    "마지막 모퉁이의 빈 벤치는 바다를 향하고 있다. 그곳에서 보면 곶은 구름보다 조금 어둡다. 빛이 바뀌자 언덕에서 희미하게 보이던 길이 갑자기 선명해진다."
+  ],
+  "fr": [
+    "Du haut de la dune, le sentier trace une ligne fine dans les herbes. Il disparaît derrière une crête, puis réapparaît un peu plus près de l’eau.",
+    "La marée a laissé un ruban sombre sur le sable. Un petit oiseau le longe et s’arrête chaque fois que la vague se retire.",
+    "Plus loin, le vent a peigné le sable en fins sillons réguliers. Ce soir, une nouvelle piste de pas les traversera.",
+    "Dans le virage, deux planches enjambent une flaque peu profonde. Le sel et le soleil ont donné une teinte argentée à la plus vieille. Entre les planches, l’eau reflète chaque nuage en entier.",
+    "Au-delà de la flaque, de petites fleurs roses s’abritent entre les pierres. Je m’arrête pour vider le sable de mes chaussures et j’entends enfin le bruit sourd des vagues derrière la dune.",
+    "Au dernier tournant, un banc vide fait face à la mer. De là, le cap paraît plus sombre que les nuages. Lorsque la lumière change, le sentier à peine visible depuis la dune se dessine nettement."
+  ],
+  "de": [
+    "Von der Düne aus ist der Pfad nur ein schmaler Strich im Gras. Hinter einem Kamm verschwindet er und taucht etwas näher am Wasser wieder auf.",
+    "Die Ebbe hat einen dunklen Saum im Sand hinterlassen. Ein kleiner Strandvogel folgt ihm und hält jedes Mal inne, wenn eine Welle zurückweicht.",
+    "Weiter an der Küste hat der Wind den Sand in feine Rillen gekämmt. Bis zum Abend wird eine neue Spur von Fußabdrücken darüberführen.",
+    "In der Kurve führen zwei Bretter über eine flache Pfütze. Das ältere ist von Salz und Sonne silbergrau geworden. Dazwischen liegt das Wasser so still, dass sich jede Wolke darin spiegelt.",
+    "Hinter der Pfütze wachsen kleine rosa Blüten zwischen den Steinen. Ich halte an, um den Sand aus den Schuhen zu schütteln, und höre an diesem Morgen zum ersten Mal die Wellen hinter der Düne.",
+    "An der letzten Biegung steht eine leere Bank mit Blick aufs Meer. Von hier wirkt das Kap dunkler als die Wolken. Als sich das Licht ändert, ist der Pfad von der Düne aus plötzlich deutlich zu erkennen."
+  ],
   "ar": [
     "من قمة الكثيب يبدو الممر خطًا رفيعًا بين الأعشاب. يختفي خلف مرتفع رملي ثم يظهر من جديد أقرب قليلًا إلى الماء.",
     "تركت الأمواج خطًا داكنًا على الرمل. يتبعه طائر شاطئي صغير ويتوقف كلما انحسرت موجة.",
-    "على امتداد الساحل رسمت الريح في الرمل تموجات دقيقة متساوية. ومع المساء ستقطعها آثار أقدام جديدة."
+    "على امتداد الساحل رسمت الريح في الرمل تموجات دقيقة متساوية. ومع المساء ستقطعها آثار أقدام جديدة.",
+    "عند المنعطف يمتد لوحان فوق بركة ضحلة. اكتسب أقدمهما لونًا فضيًا من أثر الملح والشمس. والماء بينهما ساكن إلى حد أن الغيوم العابرة تنعكس فيه كاملة.",
+    "بعد البركة تختبئ زهور وردية صغيرة بين الحجارة. أتوقف لأنفض الرمل من حذائي، فأسمع لأول مرة ذلك الصباح صوت الأمواج الخافت خلف الكثيب.",
+    "عند المنعطف الأخير مقعد خالٍ يواجه الماء. يبدو رأس اليابسة من هناك أغمق من الغيوم. وحين يتغير الضوء، يتضح الدرب الذي كاد يختفي من أعلى الكثيب."
   ],
   "hi": [
     "टीले की चोटी से पगडंडी घास में खिंची एक पतली लकीर-सी दिखती है। वह एक उभार के पीछे ओझल होती है और फिर पानी के कुछ और पास दिखने लगती है।",
     "ज्वार रेत पर एक गहरी लकीर छोड़ गया है। एक छोटी चिड़िया उसके साथ-साथ चलती है और हर बार लहर लौटने पर ठिठक जाती है।",
-    "तट पर आगे हवा ने रेत को सँवारकर बारीक, एक जैसी धारियाँ बना दी हैं। शाम तक उन पर पैरों के नए निशान पड़ जाएँगे।"
+    "तट पर आगे हवा ने रेत को सँवारकर बारीक, एक जैसी धारियाँ बना दी हैं। शाम तक उन पर पैरों के नए निशान पड़ जाएँगे।",
+    "मोड़ पर उथले पानी के ऊपर दो तख्ते रखे हैं। पुराना तख्ता नमक और धूप से चाँदी जैसा हो गया है। उनके बीच शांत पानी में गुज़रते बादल की पूरी छवि दिखती है।",
+    "पानी के आगे पत्थरों के बीच छोटे गुलाबी फूल हैं। जूतों से रेत निकालने के लिए मैं रुकता हूँ और उस सुबह पहली बार टीले के पीछे लहरों की धीमी आवाज़ सुनता हूँ।",
+    "आख़िरी मोड़ पर समुद्र की ओर एक खाली बेंच है। वहाँ से ज़मीन का उभरा सिरा बादलों से गहरा दिखता है। रोशनी बदलते ही टीले से धुँधली दिखने वाली पगडंडी साफ़ हो जाती है।"
   ],
   "ru": [
     "С вершины дюны тропинка кажется тонкой чертой в траве. Она пропадает за гребнем и снова появляется чуть ближе к воде.",
     "Прилив оставил на песке тёмную полоску. Вдоль неё бежит маленький кулик и останавливается каждый раз, когда волна отступает.",
-    "Дальше по берегу ветер прочесал песок, оставив тонкие ровные гребни. К вечеру их пересекут свежие следы."
+    "Дальше по берегу ветер прочесал песок, оставив тонкие ровные гребни. К вечеру их пересекут свежие следы.",
+    "На повороте кто-то перекинул через мелкую лужу две доски. Старая посеребрилась от соли и солнца. Между досками вода так спокойна, что каждое облако отражается в ней целиком.",
+    "За лужей среди камней растут мелкие розовые цветы. Останавливаюсь вытряхнуть песок из обуви и впервые за это утро слышу глухой шум прибоя за дюной.",
+    "На последнем повороте пустая скамейка смотрит на море. Отсюда мыс кажется темнее облаков. Когда меняется свет, тропа, едва различимая с дюны, вдруг становится видна целиком."
   ]
 }

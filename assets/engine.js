@@ -13,6 +13,11 @@
   function pageSeconds(settings) {
     return settings.timing === "beats" ? beatSeconds(settings.bpm, settings.beats) : settings.interval;
   }
+  function speedAt(position, max = 600) { return Math.round(max ** (position / 1000)); }
+  function speedPosition(speed, max = 600) { return Math.round(Math.log(speed) / Math.log(max) * 1000); }
+  function atBoundary(bounds, position, direction) {
+    return ["up", "left"].includes(direction) ? position <= bounds.min + 0.5 : position >= bounds.max - 0.5;
+  }
   function config(input = {}) {
     const clamp = (v, lo, hi, fallback) => Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : fallback;
     const validBeats = beatSeconds(input.bpm, input.beats) !== null;
@@ -53,11 +58,22 @@
     }
     setTarget(target) {
       this.cancel(); this.loop = null; this.target = target;
+      this.remainingCountdown = 0;
       this.emit("ready", target ? t("Scroll area selected") : t("Choose a scroll area"));
     }
     configure(settings) {
-      this.settings = config(settings);
-      if (["running", "countdown"].includes(this.state)) this.pause(t("Settings changed. Resume when ready."));
+      const next = config(settings);
+      const structuralChange = ["direction", "mode"].some(key => next[key] !== this.settings[key]) ||
+        (this.state === "countdown" && next.countdown !== this.settings.countdown);
+      const timerChanged = pageSeconds(next) !== pageSeconds(this.settings);
+      this.settings = next;
+      if (structuralChange && ["running", "countdown"].includes(this.state)) {
+        this.pause(t("Settings changed. Resume when ready."));
+      } else if (timerChanged && this.state === "running" && this.mode === "paged") {
+        this.cancel();
+        this.last = this.clock.now();
+        this.schedule();
+      }
     }
     get mode() { return this.loop ? "continuous" : this.settings.mode; }
     get direction() { return this.loop ? "down" : this.settings.direction; }
@@ -75,14 +91,23 @@
       if (!this.target?.connected()) return this.emit("error", t("Scroll area unavailable. Select it again."));
       if (!this.target.canScroll(this.direction)) return this.emit("error", t("No scroll range in this direction."));
       this.remainder = 0; this.stalledAt = null;
-      if (this.settings.countdown > 0) {
-        this.emit("countdown", t("Starting in {0} seconds", this.settings.countdown));
-        const generation = this.generation;
-        this.tokenKind = "timer";
-        this.token = this.clock.setTimer(() => {
-          if (generation === this.generation) this.run();
-        }, this.settings.countdown * 1000);
-      } else this.run();
+      this.remainingCountdown = this.settings.countdown * 1000;
+      this.beginCountdown();
+    }
+    beginCountdown() {
+      this.deadline = this.clock.now() + this.remainingCountdown;
+      this.countDown();
+    }
+    countDown() {
+      const remaining = this.deadline - this.clock.now();
+      if (remaining <= 0) { this.remainingCountdown = 0; this.run(); return; }
+      const seconds = Math.ceil(remaining / 1000);
+      this.emit("countdown", t(seconds === 1 ? "Starting in {0} second" : "Starting in {0} seconds", seconds));
+      const generation = this.generation;
+      this.tokenKind = "timer";
+      this.token = this.clock.setTimer(() => {
+        if (generation === this.generation) this.countDown();
+      }, remaining - (seconds - 1) * 1000);
     }
     run() {
       if (this.target?.validate?.() === false) return;
@@ -117,15 +142,16 @@
       let amount;
       if (this.mode === "continuous") {
         this.remainder += this.settings.speed * Math.max(0, Math.min(elapsed, 0.1));
-        amount = Math.floor(this.remainder); this.remainder -= amount;
+        const step = this.target.step?.() ?? 1;
+        amount = Math.floor((this.remainder + 1e-9) / step) * step;
       } else amount = Math.max(1, this.target.viewport(horizontal) * this.settings.pageFraction);
       if (amount > 0) {
         const before = this.target.position(horizontal);
         if (this.loop) {
           const {a, b} = this.loop;
           if (before < a || before + amount >= b) {
-            if (before < b && before >= a) this.target.move(false, b - before);
             this.target.move(false, a - this.target.position(false));
+            this.remainder = 0;
             this.stalledAt = null;
             this.schedule();
             return;
@@ -133,20 +159,37 @@
         }
         this.target.move(horizontal, sign * amount);
         const after = this.target.position(horizontal);
+        const moved = (after - before) * sign;
+        if (this.mode === "continuous") {
+          const bounds = moved <= 0 ? this.target.bounds?.(horizontal) : null;
+          this.remainder = moved > 0 ? this.remainder - moved :
+            bounds && !atBoundary(bounds, before, this.direction) ? Math.min(1, this.remainder) : 0;
+        } else {
+          const bounds = this.target.bounds?.(horizontal);
+          if ((bounds && atBoundary(bounds, after, this.direction)) || Math.abs(moved) < 0.01) {
+            return this.complete();
+          }
+        }
         if (Math.abs(after - before) < 0.01) {
           if (this.stalledAt === null) this.stalledAt = now;
-          if (now - this.stalledAt >= 2500) return this.stop(t("Boundary reached, or the page did not accept scrolling."), "completed");
+          if (now - this.stalledAt >= 2500) return this.complete();
         } else this.stalledAt = null;
       }
       this.schedule();
     }
-    pause(reason = t("Paused")) { this.cancel(); this.emit("paused", reason); }
+    pause(reason = t("Paused")) {
+      if (this.state === "countdown") this.remainingCountdown = Math.max(0, this.deadline - this.clock.now());
+      this.cancel(); this.emit("paused", reason);
+    }
     resume() {
       if (this.state !== "paused") return;
       if (!this.target?.connected()) return this.emit("error", t("Scroll area unavailable. Select it again."));
-      this.run();
+      this.beginCountdown();
     }
-    stop(reason = t("Stopped"), state = "stopped") { this.cancel(); this.loop = null; this.emit(state, reason); }
+    stop(reason = t("Stopped"), state = "stopped") {
+      this.cancel(); this.loop = null; this.remainingCountdown = 0; this.emit(state, reason);
+    }
+    complete() { this.stop(t("Boundary reached, or the page did not accept scrolling."), "completed"); }
   }
-  globalThis.ScrollCadenceCore = { defaults, config, beatSeconds, pageSeconds, Engine };
+  globalThis.ScrollCadenceCore = { defaults, config, beatSeconds, pageSeconds, speedAt, speedPosition, Engine };
 })();

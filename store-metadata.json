@@ -1,10 +1,10 @@
 {
-  "sourceVersion": "1.0.1",
+  "sourceVersion": "1.1.0",
   "locales": {
     "en-US": {
       "name": "ScrollCadence: Auto Scroll",
-      "subtitle": "Safari Reading & Timed Paging",
-      "summary": "Let Safari webpages move at your pace. Set speed or a page interval, choose a scroll area, and pause or resume from the floating controls.",
+      "subtitle": "Safari: Read Scripts & Scores",
+      "summary": "Give a talk from your Safari script or practice a tricky passage. Follow a guide line, turn the page to your tempo or loop between two marks.",
       "features": [
         "Scroll up, down, left or right.",
         "Adjust continuous scrolling speed.",
@@ -17,8 +17,8 @@
     },
     "zh-Hans": {
       "name": "ScrollCadence：网页自动滚动",
-      "subtitle": "Safari 阅读调速、定时翻页与区域选择",
-      "summary": "让 Safari 长网页按你的节奏自动滚动。设置速度或翻页间隔，选择整页或内部区域，并用浮动工具条随时暂停、继续或停止。",
+      "subtitle": "Safari 网页提词、按节拍翻谱",
+      "summary": "把 Safari 里的网页当讲稿，沿参考线往下读。练琴时按节拍翻半屏，遇到难段就设 A、B 两点，让谱面反复滚过这一段。",
       "features": [
         "支持上、下、左、右四个方向。",
         "连续滚动，可调节速度。",
@@ -31,8 +31,8 @@
     },
     "zh-Hant": {
       "name": "ScrollCadence：網頁自動捲動",
-      "subtitle": "Safari 閱讀調速、定時翻頁與區域選取",
-      "summary": "讓 Safari 長網頁按你的步調自動捲動。設定速度或翻頁間隔，選取整頁或內部區域，並用浮動工具列隨時暫停、繼續或停止。",
+      "subtitle": "Safari 網頁提詞、依節拍翻譜",
+      "summary": "打開 Safari 裡的網頁講稿，沿著參考線朗讀。練琴時依節拍翻半個畫面，碰到難段就標出 A、B，讓樂譜反覆捲過這一段。",
       "features": [
         "支援上、下、左、右四個方向。",
         "連續捲動，可調整速度。",
@@ -45,8 +45,8 @@
     },
     "es": {
       "name": "ScrollCadence: Desplazamiento",
-      "subtitle": "Safari: lectura automática",
-      "summary": "Lee páginas largas en Safari a tu ritmo. Ajusta la velocidad o el intervalo, elige una zona y controla la lectura desde los botones flotantes.",
+      "subtitle": "Safari: guiones y partituras",
+      "summary": "Sigue una línea de lectura al dar una charla. Al ensayar, pasa la partitura a tu ritmo y repite los compases difíciles entre dos marcas.",
       "features": [
         "Desplázate arriba, abajo, a la izquierda o a la derecha.",
         "Ajusta la velocidad del desplazamiento continuo.",
@@ -59,8 +59,8 @@
     },
     "ja": {
       "name": "ScrollCadence：自動スクロール",
-      "subtitle": "Safariの読書速度調整と定時ページ送り",
-      "summary": "Safariの長いウェブページを自分のペースで。速度やページ送りの間隔、対象領域を選び、フローティング操作で一時停止・再開できます。",
+      "subtitle": "Safariで原稿読み・拍数で譜めくり",
+      "summary": "Safariで開いた原稿にガイド線を表示。演奏中は拍数に合わせて譜面を送り、難しい一節はAとBで囲んで繰り返し練習できます。",
       "features": [
         "上下左右の4方向にスクロール。",
         "連続スクロールの速度を調整。",
@@ -73,8 +73,8 @@
     },
     "ko": {
       "name": "ScrollCadence: 자동 스크롤",
-      "subtitle": "Safari 읽기 속도·간격별 페이지 넘김",
-      "summary": "Safari의 긴 웹페이지를 원하는 속도로 읽으세요. 속도나 페이지 간격, 영역을 선택하고 플로팅 컨트롤로 일시 정지하거나 재개할 수 있습니다.",
+      "subtitle": "Safari 대본 읽기와 박자별 악보 넘김",
+      "summary": "Safari 대본에 안내선을 띄우고 발표하세요. 연주할 때는 박자에 맞춰 악보를 넘기고, 어려운 구간은 A와 B로 표시해 반복할 수 있습니다.",
       "features": [
         "위, 아래, 왼쪽, 오른쪽으로 스크롤합니다.",
         "연속 스크롤 속도를 조절합니다.",
@@ -87,8 +87,8 @@
     },
     "fr": {
       "name": "ScrollCadence: Défilement auto",
-      "subtitle": "Safari : lire à votre rythme",
-      "summary": "Lisez les longues pages Safari à votre rythme. Réglez la vitesse ou l’intervalle, choisissez une zone et utilisez les commandes flottantes.",
+      "subtitle": "Safari : textes et partitions",
+      "summary": "Lisez votre texte en suivant une ligne de repère. Pour répéter en musique, faites avancer la partition au tempo voulu et reprenez un passage en boucle.",
       "features": [
         "Défilez vers le haut, le bas, la gauche ou la droite.",
         "Réglez la vitesse du défilement continu.",
@@ -101,8 +101,8 @@
     },
     "de": {
       "name": "ScrollCadence: Auto-Scroll",
-      "subtitle": "Safari: Lesetempo & Seiten",
-      "summary": "Lies lange Safari-Seiten in deinem Tempo. Wähle Geschwindigkeit oder Seitenintervall, markiere einen Bereich und nutze die schwebenden Steuerelemente.",
+      "subtitle": "Safari: Redetext und Noten",
+      "summary": "Lies beim Vortragen an einer Hilfslinie entlang. Blättere beim Musizieren im eigenen Tempo um und übe schwierige Passagen in einer A–B-Schleife.",
       "features": [
         "Nach oben, unten, links oder rechts scrollen.",
         "Die Geschwindigkeit beim kontinuierlichen Scrollen anpassen.",
@@ -115,8 +115,8 @@
     },
     "ar": {
       "name": "ScrollCadence: تمرير تلقائي",
-      "subtitle": "قراءة وتقليب بمؤقت في سفاري",
-      "summary": "اقرأ صفحات سفاري بإيقاعك. اضبط السرعة أو الفاصل بين الصفحات واختر منطقة، ثم أوقف التمرير مؤقتًا أو استأنفه من الشريط العائم.",
+      "subtitle": "سفاري للخطب والنوتة الموسيقية",
+      "summary": "اقرأ خطابك مع خط إرشادي في سفاري. أثناء العزف، اقلب النوتة حسب الإيقاع وكرر المقطع الصعب بين علامتين.",
       "features": [
         "مرّر لأعلى أو لأسفل أو لليسار أو لليمين.",
         "اضبط سرعة التمرير المستمر.",
@@ -129,8 +129,8 @@
     },
     "hi": {
       "name": "ScrollCadence: ऑटो स्क्रोल",
-      "subtitle": "Safari पठन और पृष्ठ टाइमर",
-      "summary": "Safari पेज अपनी गति से पढ़ें। गति या पृष्ठ अंतराल तय करें, क्षेत्र चुनें और फ़्लोटिंग बार से विराम दें या जारी रखें।",
+      "subtitle": "Safari में भाषण और स्वरलिपि",
+      "summary": "भाषण देते समय रेखा के सहारे पढ़ें। संगीत के अभ्यास में बीट के हिसाब से पन्ना बढ़ाएँ और मुश्किल अंश को दो निशानों के बीच दोहराएँ।",
       "features": [
         "ऊपर, नीचे, बाएँ या दाएँ स्क्रोल करें।",
         "लगातार स्क्रोल की गति बदलें।",
@@ -143,8 +143,8 @@
     },
     "ru": {
       "name": "ScrollCadence: Автопрокрутка",
-      "subtitle": "Чтение и таймер для Safari",
-      "summary": "Читайте в Safari в своём темпе. Выберите область, задайте скорость или интервал между страницами и управляйте прокруткой с плавающей панели.",
+      "subtitle": "Safari: речь и ноты",
+      "summary": "Читайте речь с экрана по направляющей линии. На репетиции перелистывайте ноты в своём темпе и повторяйте трудный отрывок между двумя метками.",
       "features": [
         "Прокручивайте вверх, вниз, влево или вправо.",
         "Настраивайте скорость непрерывной прокрутки.",

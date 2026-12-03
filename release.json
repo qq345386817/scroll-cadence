@@ -14,20 +14,30 @@
     ],
     "notarized": true,
     "build": "12",
-    "bundleIdentifier": "com.luopeike.ScrollCadence.Desktop"
+    "bundleIdentifier": "com.luopeike.ScrollCadence.Desktop",
+    "bytes": 3139722
   },
   "iOS": {
     "status": "available",
-    "version": "1.0.0",
-    "pendingVersion": "1.0.1",
+    "version": "1.1.0",
     "appStoreURL": "https://apps.apple.com/app/id6827527960",
     "minimumOS": "17.0",
     "price": "free"
   },
   "SafariMac": {
-    "status": "waiting_for_review",
-    "pendingVersion": "1.0.1",
-    "appStoreURL": null,
-    "bundleIdentifier": "com.luopeike.ScrollCadence"
+    "status": "available",
+    "appStoreURL": "https://apps.apple.com/app/id6827527960",
+    "bundleIdentifier": "com.luopeike.ScrollCadence",
+    "version": "1.1.0"
+  },
+  "chrome": {
+    "status": "available",
+    "version": "1.1.0",
+    "storeURL": "https://chromewebstore.google.com/detail/scrollcadence/mamcebikipmecgfdpgbiolddaoaebdfj"
+  },
+  "edge": {
+    "status": "available",
+    "version": "1.1.0",
+    "storeURL": "https://microsoftedge.microsoft.com/addons/detail/scrollcadence/bdefeefhobkiebjnidhifbapdmpcmmhp"
   }
 }
