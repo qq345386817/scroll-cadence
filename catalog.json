@@ -341,7 +341,18 @@
     "Native page interval: {0}": "Native page interval: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "While scrolling, press {0} to slow down or {1} to speed up.",
     "Scroll speed shortcuts are unavailable.": "Scroll speed shortcuts are unavailable.",
-    "Requires {0} or {1}": "Requires {0} or {1}"
+    "Requires {0} or {1}": "Requires {0} or {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.",
+    "Rate on the App Store": "Rate on the App Store",
+    "Leave a rating": "Leave a rating",
+    "Not now": "Not now",
+    "Is ScrollCadence free, or does it require a subscription?": "Is ScrollCadence free, or does it require a subscription?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.",
+    "Free · Local privacy": "Free · Local privacy",
+    "BPM · Half-screen paging": "BPM · Half-screen paging",
+    "Free, private, ready in seconds": "Free, private, ready in seconds"
   },
   "zh-Hans": {
     "Ready": "就绪",
@@ -685,7 +696,18 @@
     "Native page interval: {0}": "原生翻页间隔：{0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "滚动时按 {0} 减速，按 {1} 加速。",
     "Scroll speed shortcuts are unavailable.": "滚动调速快捷键不可用。",
-    "Requires {0} or {1}": "需要 {0} 或 {1}"
+    "Requires {0} or {1}": "需要 {0} 或 {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "觉得 ScrollCadence 顺手吗？欢迎留个评分，支持这款免费小工具。",
+    "Rate on the App Store": "前往 App Store 评分",
+    "Leave a rating": "去评分",
+    "Not now": "暂不",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadence 是免费的吗？需要订阅或内购吗？",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence 在 iPhone、iPad、Mac、Chrome 与 Edge 上完全免费，无订阅、无内购、无广告，也无需注册账号。",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "可以用 ScrollCadence 做网页提词器、自动翻乐谱或吉他谱吗？",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "可以。读稿时可开启横向提词参考线与 3 秒或 5 秒启动倒计时；看谱时可按曲速 BPM 与每页拍数自动翻半屏，还支持标记 A–B 两点循环练习以及同页双栏按进度同步。",
+    "Free · Local privacy": "完全免费 · 本地隐私",
+    "BPM · Half-screen paging": "BPM · 半屏翻谱",
+    "Free, private, ready in seconds": "完全免费，隐私留在本地"
   },
   "zh-Hant": {
     "Ready": "就緒",
@@ -1029,7 +1051,18 @@
     "Native page interval: {0}": "原生翻頁間隔：{0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "捲動時按 {0} 減速，按 {1} 加速。",
     "Scroll speed shortcuts are unavailable.": "捲動調速快速鍵無法使用。",
-    "Requires {0} or {1}": "需要 {0} 或 {1}"
+    "Requires {0} or {1}": "需要 {0} 或 {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "覺得 ScrollCadence 順手嗎？歡迎留下評分，支持這款免費小工具。",
+    "Rate on the App Store": "前往 App Store 評分",
+    "Leave a rating": "前往評分",
+    "Not now": "稍後",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadence 是免費的嗎？需要訂閱或內購嗎？",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence 在 iPhone、iPad、Mac、Chrome 與 Edge 上完全免費，無訂閱、無內購、無廣告，也不需註冊帳號。",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "可以用 ScrollCadence 做網頁提詞機、自動翻樂譜或吉他譜嗎？",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "可以。讀稿時可開啟橫向提詞參考線與 3 秒或 5 秒啟動倒數；看譜時可依曲速 BPM 與每頁拍數自動翻半頁，並支援標記 A–B 兩點循環練習及同頁雙欄依進度同步。",
+    "Free · Local privacy": "完全免費 · 本機隱私",
+    "BPM · Half-screen paging": "BPM · 半頁翻譜",
+    "Free, private, ready in seconds": "完全免費，隱私留在本機"
   },
   "es": {
     "Ready": "Listo",
@@ -1373,7 +1406,18 @@
     "Native page interval: {0}": "Intervalo de página nativa: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "Durante el desplazamiento, pulsa {0} para reducir la velocidad o {1} para aumentarla.",
     "Scroll speed shortcuts are unavailable.": "Los atajos de velocidad no están disponibles.",
-    "Requires {0} or {1}": "Requiere {0} o {1}"
+    "Requires {0} or {1}": "Requiere {0} o {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "¿Te resulta útil ScrollCadence? Una valoración ayuda a mejorar esta herramienta gratuita.",
+    "Rate on the App Store": "Valorar en el App Store",
+    "Leave a rating": "Valorar",
+    "Not now": "Ahora no",
+    "Is ScrollCadence free, or does it require a subscription?": "¿ScrollCadence es gratis o requiere suscripción?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence es totalmente gratis en iPhone, iPad, Mac, Chrome y Edge: sin suscripciones, compras integradas, anuncios ni cuentas.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "¿Puedo usar ScrollCadence como teleprónter o para partituras y tablaturas?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Sí. Muestra una línea guía horizontal con cuenta atrás de 3 o 5 segundos para guiones, avanza partituras media pantalla según BPM y pulsos por página, repite tramos A–B para ensayar o sincroniza dos columnas por progreso.",
+    "Free · Local privacy": "Gratis · Privacidad local",
+    "BPM · Half-screen paging": "BPM · Media pantalla",
+    "Free, private, ready in seconds": "Gratis, privado y listo al instante"
   },
   "ja": {
     "Ready": "準備完了",
@@ -1717,7 +1761,18 @@
     "Native page interval: {0}": "標準ページ送りの間隔：{0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "スクロール中に {0} で減速、{1} で加速できます。",
     "Scroll speed shortcuts are unavailable.": "速度調整のショートカットは使用できません。",
-    "Requires {0} or {1}": "{0} または {1} が必要です"
+    "Requires {0} or {1}": "{0} または {1} が必要です",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "ScrollCadence はお役に立っていますか？評価で無料ツールの改善を応援していただけます。",
+    "Rate on the App Store": "App Store で評価する",
+    "Leave a rating": "評価する",
+    "Not now": "あとで",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadenceは無料ですか？サブスクリプションは必要ですか？",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadenceはiPhone、iPad、Mac、Chrome、Edgeですべて完全無料です。サブスクリプション、アプリ内課金、広告、アカウント登録は一切ありません。",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "プロンプター原稿や楽譜・ギターコード譜の自動スクロールに使えますか？",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "はい。原稿読みには3秒・5秒の開始カウントダウンと横方向のガイド線を表示でき、楽譜ではBPMと1ページあたりの拍数で半画面ずつ自動送りできます。A–B区間ループ練習や2カラムの進行度連動にも対応しています。",
+    "Free · Local privacy": "完全無料 · ローカル保存",
+    "BPM · Half-screen paging": "BPM · 半画面送り",
+    "Free, private, ready in seconds": "完全無料、データは端末内に"
   },
   "ko": {
     "Ready": "준비됨",
@@ -2061,7 +2116,18 @@
     "Native page interval: {0}": "기본 페이지 이동 간격: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "스크롤 중 {0} 키로 속도를 낮추고 {1} 키로 높이세요.",
     "Scroll speed shortcuts are unavailable.": "스크롤 속도 단축키를 사용할 수 없습니다.",
-    "Requires {0} or {1}": "{0} 또는 {1} 필요"
+    "Requires {0} or {1}": "{0} 또는 {1} 필요",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "ScrollCadence가 도움이 되셨나요? 짧은 평가가 이 무료 도구를 가꾸는 데 큰 힘이 됩니다.",
+    "Rate on the App Store": "App Store에서 평가하기",
+    "Leave a rating": "평가하기",
+    "Not now": "나중에",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadence는 무료인가요, 아니면 구독이 필요한가요?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence는 iPhone, iPad, Mac, Chrome, Edge에서 모두 완전 무료이며 구독, 인앱 결제, 광고, 계정 가입이 없습니다.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "프롬프터 대본이나 악보·기타 코드 악보 자동 넘기기에 쓸 수 있나요?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "네. 대본 낭독 시 3초·5초 시작 카운트다운과 가로 안내선을 띄울 수 있고, 악보는 BPM과 페이지당 박수로 반 화면씩 넘길 수 있습니다. A–B 구간 반복 연습과 두 열 진행률 연동도 지원합니다.",
+    "Free · Local privacy": "완전 무료 · 로컬 개인정보",
+    "BPM · Half-screen paging": "BPM · 반 화면 넘김",
+    "Free, private, ready in seconds": "완전 무료, 기기 안에서 안전하게"
   },
   "fr": {
     "Ready": "Prêt",
@@ -2405,7 +2471,18 @@
     "Native page interval: {0}": "Intervalle de saut de page natif : {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "Pendant le défilement, appuyez sur {0} pour ralentir ou sur {1} pour accélérer.",
     "Scroll speed shortcuts are unavailable.": "Les raccourcis de vitesse ne sont pas disponibles.",
-    "Requires {0} or {1}": "Nécessite {0} ou {1}"
+    "Requires {0} or {1}": "Nécessite {0} ou {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "ScrollCadence vous est utile ? Une note aide à faire évoluer cet outil gratuit.",
+    "Rate on the App Store": "Noter sur l’App Store",
+    "Leave a rating": "Noter",
+    "Not now": "Pas maintenant",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadence est-il gratuit ou nécessite-t-il un abonnement ?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence est entièrement gratuit sur iPhone, iPad, Mac, Chrome et Edge, sans abonnement, achat intégré, publicité ni compte.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "Puis-je utiliser ScrollCadence comme prompteur ou pour des partitions et tablatures ?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Oui. Affichez une ligne de repère horizontale avec compte à rebours de 3 ou 5 secondes pour vos discours, avancez vos partitions par demi-écran selon le tempo BPM et les temps par page, répétez un passage en boucle A–B ou synchronisez deux colonnes.",
+    "Free · Local privacy": "Gratuit · Confidentialité locale",
+    "BPM · Half-screen paging": "BPM · Demi-écran",
+    "Free, private, ready in seconds": "Gratuit, privé et prêt en quelques secondes"
   },
   "de": {
     "Ready": "Bereit",
@@ -2749,7 +2826,18 @@
     "Native page interval: {0}": "Intervall für native Seitenwechsel: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "Drücke beim Scrollen {0}, um das Tempo zu senken, oder {1}, um es zu erhöhen.",
     "Scroll speed shortcuts are unavailable.": "Die Tastenkürzel für das Scrolltempo sind nicht verfügbar.",
-    "Requires {0} or {1}": "Erfordert {0} oder {1}"
+    "Requires {0} or {1}": "Erfordert {0} oder {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "Hilft dir ScrollCadence? Eine kurze Bewertung unterstützt dieses kostenlose Werkzeug.",
+    "Rate on the App Store": "Im App Store bewerten",
+    "Leave a rating": "Bewerten",
+    "Not now": "Nicht jetzt",
+    "Is ScrollCadence free, or does it require a subscription?": "Ist ScrollCadence kostenlos oder ist ein Abo erforderlich?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence ist auf iPhone, iPad, Mac, Chrome und Edge komplett kostenlos – ohne Abos, In-App-Käufe, Werbung oder Konto.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "Eignet sich ScrollCadence als Teleprompter oder für Noten und Gitarren-Tabs?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Ja. Blende für Redetexte eine horizontale Leselinie mit 3- oder 5-Sekunden-Countdown ein, blättere Noten per BPM und Schlägen pro Seite um einen halben Bildschirm weiter, übe Abschnitte in der A–B-Schleife oder synchronisiere zwei Spalten.",
+    "Free · Local privacy": "Kostenlos · Lokal & privat",
+    "BPM · Half-screen paging": "BPM · Halber Bildschirm",
+    "Free, private, ready in seconds": "Kostenlos, privat und sofort bereit"
   },
   "ar": {
     "Ready": "جاهز",
@@ -3093,7 +3181,18 @@
     "Native page interval: {0}": "فاصل تقليب الصفحات الأصلية: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "أثناء التمرير، اضغط على {0} للإبطاء أو {1} للتسريع.",
     "Scroll speed shortcuts are unavailable.": "اختصارات سرعة التمرير غير متاحة.",
-    "Requires {0} or {1}": "يتطلب {0} أو {1}"
+    "Requires {0} or {1}": "يتطلب {0} أو {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "هل يفيدك ScrollCadence؟ تقييمك السريع يدعم استمرار هذه الأداة المجانية.",
+    "Rate on the App Store": "التقييم في App Store",
+    "Leave a rating": "تقييم",
+    "Not now": "ليس الآن",
+    "Is ScrollCadence free, or does it require a subscription?": "هل ScrollCadence مجاني أم يتطلب اشتراكًا؟",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "تطبيق ScrollCadence مجاني بالكامل على iPhone وiPad وMac وChrome وEdge، دون اشتراكات أو مشتريات داخلية أو إعلانات أو حسابات.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "هل يمكن استخدام ScrollCadence كملقّن نصوص أو لتقليب النوتات الموسيقية؟",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "نعم. يمكنك إظهار خط إرشادي أفقي مع عدّاد تنازلي ٣ أو ٥ ثوانٍ للخطابات، وتقليب النوتات بمقدار نصف شاشة حسب سرعة الإيقاع (BPM) وعدد النبضات، وتكرار المقاطع بين A وB للتمرين، أو مزامنة عمودين حسب التقدم.",
+    "Free · Local privacy": "مجاني · خصوصية محلية",
+    "BPM · Half-screen paging": "BPM · نصف شاشة",
+    "Free, private, ready in seconds": "مجاني وخاص وجاهز خلال ثوانٍ"
   },
   "hi": {
     "Ready": "तैयार",
@@ -3437,7 +3536,18 @@
     "Native page interval: {0}": "ऐप के पृष्ठ बदलने का अंतराल: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "स्क्रोल करते समय गति घटाने के लिए {0} और बढ़ाने के लिए {1} दबाएँ।",
     "Scroll speed shortcuts are unavailable.": "स्क्रोल गति के शॉर्टकट उपलब्ध नहीं हैं।",
-    "Requires {0} or {1}": "{0} या {1} ज़रूरी है"
+    "Requires {0} or {1}": "{0} या {1} ज़रूरी है",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "क्या ScrollCadence उपयोगी लगा? आपकी एक रेटिंग इस मुफ़्त टूल को आगे बढ़ाने में मदद करती है।",
+    "Rate on the App Store": "App Store पर रेट करें",
+    "Leave a rating": "रेट करें",
+    "Not now": "अभी नहीं",
+    "Is ScrollCadence free, or does it require a subscription?": "क्या ScrollCadence मुफ़्त है या इसके लिए सदस्यता चाहिए?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence iPhone, iPad, Mac, Chrome और Edge पर पूरी तरह मुफ़्त है—कोई सदस्यता, इन-ऐप खरीदारी, विज्ञापन या खाता नहीं है।",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "क्या मैं ScrollCadence को टेलीप्रॉम्प्टर, स्वरलिपि या गिटार टैब के लिए उपयोग कर सकता हूँ?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "हाँ। भाषण के लिए 3 या 5 सेकंड के काउंटडाउन के साथ क्षैतिज गाइड रेखा दिखाएँ, BPM और प्रति पृष्ठ बीट से स्वरलिपि को आधी स्क्रीन आगे बढ़ाएँ, अभ्यास के लिए A–B खंड दोहराएँ, या दो कॉलम को प्रगति से सिंक करें।",
+    "Free · Local privacy": "मुफ़्त · स्थानीय गोपनीयता",
+    "BPM · Half-screen paging": "BPM · आधी स्क्रीन",
+    "Free, private, ready in seconds": "मुफ़्त, निजी और सेकंडों में तैयार"
   },
   "ru": {
     "Ready": "Готово",
@@ -3781,6 +3891,17 @@
     "Native page interval: {0}": "Интервал перелистывания в приложении: {0}",
     "While scrolling, press {0} to slow down or {1} to speed up.": "Во время прокрутки нажмите {0}, чтобы замедлить её, или {1}, чтобы ускорить.",
     "Scroll speed shortcuts are unavailable.": "Клавиши изменения скорости прокрутки недоступны.",
-    "Requires {0} or {1}": "Требуется {0} или {1}"
+    "Requires {0} or {1}": "Требуется {0} или {1}",
+    "Enjoying ScrollCadence? A quick rating helps keep this free tool growing.": "Нравится ScrollCadence? Ваша оценка помогает развивать этот бесплатный инструмент.",
+    "Rate on the App Store": "Оценить в App Store",
+    "Leave a rating": "Оценить",
+    "Not now": "Не сейчас",
+    "Is ScrollCadence free, or does it require a subscription?": "ScrollCadence бесплатен или требует подписки?",
+    "ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.": "ScrollCadence полностью бесплатен на iPhone, iPad, Mac, в Chrome и Edge — без подписок, встроенных покупок, рекламы и учётных записей.",
+    "Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?": "Подходит ли ScrollCadence для телесуфлёра, нот и гитарных табулатур?",
+    "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Да. Для сценариев можно включить горизонтальную линию чтения и отсчёт 3 или 5 секунд, для нот — сдвиг на пол-экрана по темпу BPM и долям на страницу, а также цикл A–B для репетиций и синхронизацию двух колонок по прогрессу.",
+    "Free · Local privacy": "Бесплатно · Локально и приватно",
+    "BPM · Half-screen paging": "BPM · Пол-экрана",
+    "Free, private, ready in seconds": "Бесплатно, приватно и сразу готово"
   }
 }

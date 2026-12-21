@@ -46,7 +46,7 @@ for (const { id } of config.locales) {
     assert.equal(schema['@context'], 'https://schema.org');
     assert(schema['@graph'].some(item => item['@type'] === 'WebPage' && item.url === canonical && item.inLanguage === id));
     if (!page) {
-      assert.equal((html.match(/<details><summary>/g) || []).length, 6, 'Six expandable FAQ answers');
+      assert.equal((html.match(/<details><summary>/g) || []).length, 8, 'Eight expandable FAQ answers');
       const software = schema['@graph'].find(item => item['@type'] === 'SoftwareApplication');
       assert.equal(software.downloadUrl, release.origin + release.macOS.dmg);
       assert(!software.aggregateRating, 'No invented ratings');

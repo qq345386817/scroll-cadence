@@ -42,6 +42,8 @@ const absolute = path => new URL(path,release.origin).href;
 const json = value => JSON.stringify(value).replace(/</g,'\\u003c');
 const faq = [
  ['Which platforms does ScrollCadence support?', []],
+ ['Is ScrollCadence free, or does it require a subscription?', ['ScrollCadence is completely free across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.']],
+ ['Can I use ScrollCadence for teleprompter scripts, sheet music or guitar tabs?', ['Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.']],
  ['How do continuous scrolling and timed pages differ?', ['Adjust speed for continuous reading, or set a page interval. Choose up, down, left or right.']],
  ['Can macOS scroll several background windows?', ['Control supported windows independently, even in the background.','Open a document or list in the target app, then refresh. Only writable scrollbars appear; scanning does not activate windows.','Background support depends on the target app’s Accessibility interface. Minimizing, hiding, revoking access or manual wheel input pauses scrolling.']],
  ['Can the iOS app scroll other apps?', ['Safari on iPhone & iPad','Browser system pages, some PDFs, canvases and cross-origin frames may be unsupported. This app does not scroll other apps.']],
@@ -59,9 +61,15 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const copy = seo[locale.id];
  const metadata = storeMetadata.locales[locale.id];
  if (!copy || !metadata) throw Error(`Missing website metadata: ${locale.id}`);
- const localizedFAQ = faq.map(([question, answers], index) => ({
+ const localizedFAQ = faq.map(([question, answers]) => ({
    question:catalog[locale.id][question],
-   answers:index === 0 ? availability(locale.id) : index === 1 ? [copy.pagingAnswer] : index === 3 ? [metadata.limitations] : answers.map(key=>catalog[locale.id][key]),
+   answers:question === 'Which platforms does ScrollCadence support?'
+     ? availability(locale.id)
+     : question === 'How do continuous scrolling and timed pages differ?'
+       ? [copy.pagingAnswer]
+       : question === 'Can the iOS app scroll other apps?'
+         ? [metadata.limitations]
+         : answers.map(key=>catalog[locale.id][key]),
  }));
  const t = key => { if (!catalog[locale.id]?.[key]) throw Error(`Missing ${locale.id}: ${key}`); return esc(catalog[locale.id][key]); };
  const href = p => routeFor(locale.id,p);
@@ -211,6 +219,14 @@ iOS App Store download: ${release.iOS.appStoreURL}. The published iOS version is
 Mac Safari is a separate sandboxed Safari Web Extension with no Accessibility access. Safari editions scroll webpages only; they do not control other apps or scroll while an iPhone is locked. Chrome and Edge use their official extension stores. Browser system pages, some PDFs, canvases and cross-origin frames may be unsupported.
 
 No account, analytics or content uploads. Scroll settings stay locally on the device. See the privacy policy for the exact platform behavior.
+
+## Pricing and common workflows
+ScrollCadence is 100% free ($0) across iPhone, iPad, Mac, Chrome and Edge, with no subscriptions, in-app purchases, ads or accounts.
+
+- **Teleprompter & scripts**: Display a horizontal reading guide line (upper third or middle) with a 3- or 5-second startup countdown and live speed adjustments; manual scrolling pauses automatically.
+- **Hands-free sheet music & guitar tabs**: Advance online scores by half a screen or a full view using BPM tempo and beats per page (for example, 96 BPM × 16 beats every 10 seconds).
+- **A–B rehearsal loops & two-column sync**: Mark A and B on vertical pages to loop tricky sections continuously, or pair two independent scrollable columns by reading progress.
+- **Long-form web reading**: Scroll full pages or selected inner scroll areas up, down, left or right in continuous or timed-page mode, with floating pause, resume and stop controls.
 
 ## Official pages
 ${config.locales.map(l=>`- [${l.name}](${absolute(routeFor(l.id,'home'))}): Product and release availability.
