@@ -3,7 +3,7 @@
   const t = (...args) => globalThis.ScrollCadenceI18n?.t(...args) ?? args[0].replace(/\{(\d+)\}/g, (_, i) => args[Number(i) + 1]);
   if (globalThis.ScrollCadenceCore) return;
   const defaults = Object.freeze({ direction: "down", mode: "continuous", speed: 40,
-    interval: 5, timing: "seconds", bpm: 96, beats: 16, pageFraction: 0.9, countdown: 3 });
+    interval: 5, timing: "seconds", bpm: 96, beats: 16, pageFraction: 0.9, countdown: 3, autoResume: false });
   function beatSeconds(bpm, beats) {
     const tempo = Number(bpm), count = Number(beats);
     const seconds = 60 * count / tempo;
@@ -31,7 +31,8 @@
       speed: clamp(input.speed, 1, 600, defaults.speed),
       interval: clamp(input.interval, 0.5, 3600, defaults.interval),
       pageFraction: clamp(input.pageFraction, 0.1, 1, defaults.pageFraction),
-      countdown: clamp(input.countdown, 0, 30, defaults.countdown)
+      countdown: clamp(input.countdown, 0, 30, defaults.countdown),
+      autoResume: input.autoResume === true || input.autoResume === "true"
     };
   }
   class Engine {
@@ -67,8 +68,10 @@
         (this.state === "countdown" && next.countdown !== this.settings.countdown);
       const timerChanged = pageSeconds(next) !== pageSeconds(this.settings);
       this.settings = next;
-      if (structuralChange && ["running", "countdown"].includes(this.state)) {
+      if (structuralChange && ["running", "countdown", "holding"].includes(this.state)) {
         this.pause(t("Settings changed. Resume when ready."));
+      } else if (!next.autoResume && this.state === "holding") {
+        this.pause();
       } else if (timerChanged && this.state === "running" && this.mode === "paged") {
         this.cancel();
         this.last = this.clock.now();
@@ -135,8 +138,14 @@
       if (!this.target?.connected()) return this.pause(t("Scroll area removed. Select it again."));
       const now = this.clock.now();
       const elapsed = (now - this.last) / 1000; this.last = now;
-      if (this.mode === "continuous" && elapsed > 1) return this.pause(t("Execution interrupted. Resume when ready."));
-      if (this.mode === "paged" && elapsed > pageSeconds(this.settings) + 2) return this.pause(t("Timer interrupted. Resume when ready."));
+      if (this.mode === "continuous" && elapsed > 1) {
+        if (this.settings.autoResume) { this.remainder = 0; this.stalledAt = null; this.schedule(); return; }
+        return this.pause(t("Execution interrupted. Resume when ready."));
+      }
+      if (this.mode === "paged" && elapsed > pageSeconds(this.settings) + 2) {
+        if (this.settings.autoResume) { this.schedule(); return; }
+        return this.pause(t("Timer interrupted. Resume when ready."));
+      }
       const horizontal = ["left", "right"].includes(this.direction);
       const sign = ["up", "left"].includes(this.direction) ? -1 : 1;
       let amount;
@@ -177,12 +186,18 @@
       }
       this.schedule();
     }
+    hold(reason = t("Holding for manual scroll…")) {
+      if (!["running", "countdown", "holding"].includes(this.state)) return;
+      if (this.state === "countdown") this.remainingCountdown = Math.max(0, this.deadline - this.clock.now());
+      this.cancel();
+      if (this.state !== "holding" || this.reason !== reason) this.emit("holding", reason);
+    }
     pause(reason = t("Paused")) {
       if (this.state === "countdown") this.remainingCountdown = Math.max(0, this.deadline - this.clock.now());
       this.cancel(); this.emit("paused", reason);
     }
     resume() {
-      if (this.state !== "paused") return;
+      if (!["paused", "holding"].includes(this.state)) return;
       if (!this.target?.connected()) return this.emit("error", t("Scroll area unavailable. Select it again."));
       this.beginCountdown();
     }

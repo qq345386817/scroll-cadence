@@ -352,7 +352,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.",
     "Free · Local privacy": "Free · Local privacy",
     "BPM · Half-screen paging": "BPM · Half-screen paging",
-    "Free, private, ready in seconds": "Free, private, ready in seconds"
+    "Free, private, ready in seconds": "Free, private, ready in seconds",
+    "After manual scroll or tab switch": "After manual scroll or tab switch",
+    "Pause playback": "Pause playback",
+    "Hold & auto-resume": "Hold & auto-resume",
+    "Holding for manual scroll…": "Holding for manual scroll…",
+    "Page hidden. Resumes when you return.": "Page hidden. Resumes when you return.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab."
   },
   "zh-Hans": {
     "Ready": "就绪",
@@ -707,7 +714,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "可以。读稿时可开启横向提词参考线与 3 秒或 5 秒启动倒计时；看谱时可按曲速 BPM 与每页拍数自动翻半屏，还支持标记 A–B 两点循环练习以及同页双栏按进度同步。",
     "Free · Local privacy": "完全免费 · 本地隐私",
     "BPM · Half-screen paging": "BPM · 半屏翻谱",
-    "Free, private, ready in seconds": "完全免费，隐私留在本地"
+    "Free, private, ready in seconds": "完全免费，隐私留在本地",
+    "After manual scroll or tab switch": "手动滚动或切换标签页后",
+    "Pause playback": "暂停滚动",
+    "Hold & auto-resume": "松手或返回后自动继续",
+    "Holding for manual scroll…": "手动操作中，松手后继续…",
+    "Page hidden. Resumes when you return.": "页面已隐藏，返回后自动继续",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手动滚动时暂缓，静止或返回标签页后自动继续。仅本地保存参数。",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "开启可选的“松手或返回后自动继续”后，手指触碰或滑动页面时会暂时停住，待滚动停稳或切回标签页后自动按原速度和方向继续。"
   },
   "zh-Hant": {
     "Ready": "就緒",
@@ -1062,7 +1076,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "可以。讀稿時可開啟橫向提詞參考線與 3 秒或 5 秒啟動倒數；看譜時可依曲速 BPM 與每頁拍數自動翻半頁，並支援標記 A–B 兩點循環練習及同頁雙欄依進度同步。",
     "Free · Local privacy": "完全免費 · 本機隱私",
     "BPM · Half-screen paging": "BPM · 半頁翻譜",
-    "Free, private, ready in seconds": "完全免費，隱私留在本機"
+    "Free, private, ready in seconds": "完全免費，隱私留在本機",
+    "After manual scroll or tab switch": "手動捲動或切換分頁後",
+    "Pause playback": "暫停捲動",
+    "Hold & auto-resume": "放開或返回後自動繼續",
+    "Holding for manual scroll…": "手動操作中，放開後繼續…",
+    "Page hidden. Resumes when you return.": "頁面已隱藏，返回後自動繼續",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手動捲動時暫緩，靜止或返回分頁後自動繼續。設定僅儲存於本機。",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "開啟可選的「放開或返回後自動繼續」後，手指觸碰或滑動頁面時會暫時停住，待捲動停穩或切回分頁後自動依原速度與方向繼續。"
   },
   "es": {
     "Ready": "Listo",
@@ -1417,7 +1438,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Sí. Muestra una línea guía horizontal con cuenta atrás de 3 o 5 segundos para guiones, avanza partituras media pantalla según BPM y pulsos por página, repite tramos A–B para ensayar o sincroniza dos columnas por progreso.",
     "Free · Local privacy": "Gratis · Privacidad local",
     "BPM · Half-screen paging": "BPM · Media pantalla",
-    "Free, private, ready in seconds": "Gratis, privado y listo al instante"
+    "Free, private, ready in seconds": "Gratis, privado y listo al instante",
+    "After manual scroll or tab switch": "Tras desplazar o cambiar de pestaña",
+    "Pause playback": "Pausar sesión",
+    "Hold & auto-resume": "Esperar y reanudar solo",
+    "Holding for manual scroll…": "Esperando fin del desplazamiento manual…",
+    "Page hidden. Resumes when you return.": "Página oculta. Se reanudará al volver.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Espera al desplazar manualmente y continúa al parar o volver a la pestaña. Ajustes locales.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "La opción «Esperar y reanudar solo» detiene el avance mientras tocas o deslizas la página y continúa automáticamente al parar o al volver a la pestaña."
   },
   "ja": {
     "Ready": "準備完了",
@@ -1772,7 +1800,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "はい。原稿読みには3秒・5秒の開始カウントダウンと横方向のガイド線を表示でき、楽譜ではBPMと1ページあたりの拍数で半画面ずつ自動送りできます。A–B区間ループ練習や2カラムの進行度連動にも対応しています。",
     "Free · Local privacy": "完全無料 · ローカル保存",
     "BPM · Half-screen paging": "BPM · 半画面送り",
-    "Free, private, ready in seconds": "完全無料、データは端末内に"
+    "Free, private, ready in seconds": "完全無料、データは端末内に",
+    "After manual scroll or tab switch": "手動スクロール・タブ切替後",
+    "Pause playback": "一時停止する",
+    "Hold & auto-resume": "操作後に自動で再開",
+    "Holding for manual scroll…": "手動操作中・離すと再開…",
+    "Page hidden. Resumes when you return.": "ページ非表示・戻ると自動で再開します。",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手動操作中は待機し、停止後やタブ復帰時に自動再開します。設定は端末内に保存。",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "オプションの「操作後に自動で再開」を選ぶと、画面に触れている間や手動スクロール中は一時待機し、スクロールが止まるかタブに戻ると同じ速度・方向で自動的に再開します。"
   },
   "ko": {
     "Ready": "준비됨",
@@ -2127,7 +2162,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "네. 대본 낭독 시 3초·5초 시작 카운트다운과 가로 안내선을 띄울 수 있고, 악보는 BPM과 페이지당 박수로 반 화면씩 넘길 수 있습니다. A–B 구간 반복 연습과 두 열 진행률 연동도 지원합니다.",
     "Free · Local privacy": "완전 무료 · 로컬 개인정보",
     "BPM · Half-screen paging": "BPM · 반 화면 넘김",
-    "Free, private, ready in seconds": "완전 무료, 기기 안에서 안전하게"
+    "Free, private, ready in seconds": "완전 무료, 기기 안에서 안전하게",
+    "After manual scroll or tab switch": "직접 스크롤·탭 전환 후",
+    "Pause playback": "일시 정지",
+    "Hold & auto-resume": "조작 후 자동 재개",
+    "Holding for manual scroll…": "직접 조작 중 · 멈추면 자동 재개…",
+    "Page hidden. Resumes when you return.": "페이지 숨김 · 돌아오면 자동으로 계속합니다.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "직접 스크롤하는 동안 대기했다가 멈추거나 탭으로 돌아오면 자동 재개됩니다. 설정은 로컬에 저장됩니다.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "선택 옵션인 ‘조작 후 자동 재개’를 켜면 화면을 터치하거나 직접 스크롤하는 동안 잠시 멈췄다가 스크롤이 멈추거나 탭으로 돌아오면 원래 속도와 방향으로 자동 재개됩니다."
   },
   "fr": {
     "Ready": "Prêt",
@@ -2482,7 +2524,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Oui. Affichez une ligne de repère horizontale avec compte à rebours de 3 ou 5 secondes pour vos discours, avancez vos partitions par demi-écran selon le tempo BPM et les temps par page, répétez un passage en boucle A–B ou synchronisez deux colonnes.",
     "Free · Local privacy": "Gratuit · Confidentialité locale",
     "BPM · Half-screen paging": "BPM · Demi-écran",
-    "Free, private, ready in seconds": "Gratuit, privé et prêt en quelques secondes"
+    "Free, private, ready in seconds": "Gratuit, privé et prêt en quelques secondes",
+    "After manual scroll or tab switch": "Après défilement manuel ou changement d’onglet",
+    "Pause playback": "Mettre en pause",
+    "Hold & auto-resume": "Attendre et reprendre auto.",
+    "Holding for manual scroll…": "En attente de la fin du défilement…",
+    "Page hidden. Resumes when you return.": "Page masquée. Reprise automatique au retour.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Attend pendant le défilement manuel et reprend à l’arrêt ou au retour sur l’onglet. Réglages locaux.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "L’option « Attendre et reprendre auto. » suspend l’avancement pendant que vous touchez ou faites défiler la page, puis reprend automatiquement à l’arrêt ou au retour sur l’onglet."
   },
   "de": {
     "Ready": "Bereit",
@@ -2837,7 +2886,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Ja. Blende für Redetexte eine horizontale Leselinie mit 3- oder 5-Sekunden-Countdown ein, blättere Noten per BPM und Schlägen pro Seite um einen halben Bildschirm weiter, übe Abschnitte in der A–B-Schleife oder synchronisiere zwei Spalten.",
     "Free · Local privacy": "Kostenlos · Lokal & privat",
     "BPM · Half-screen paging": "BPM · Halber Bildschirm",
-    "Free, private, ready in seconds": "Kostenlos, privat und sofort bereit"
+    "Free, private, ready in seconds": "Kostenlos, privat und sofort bereit",
+    "After manual scroll or tab switch": "Nach manuellem Scrollen oder Tabwechsel",
+    "Pause playback": "Pausieren",
+    "Hold & auto-resume": "Halten & automatisch fortsetzen",
+    "Holding for manual scroll…": "Wartet auf Ende des manuellen Scrollens…",
+    "Page hidden. Resumes when you return.": "Seite verborgen. Setzt bei Rückkehr fort.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Wartet beim manuellen Scrollen und setzt danach oder bei Tab-Rückkehr fort. Einstellungen bleiben lokal.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Mit der Option „Halten & automatisch fortsetzen“ pausiert der Vorschub beim Berühren oder manuellen Scrollen kurz und läuft nach dem Ausrollen oder bei Tab-Rückkehr automatisch weiter."
   },
   "ar": {
     "Ready": "جاهز",
@@ -3192,7 +3248,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "نعم. يمكنك إظهار خط إرشادي أفقي مع عدّاد تنازلي ٣ أو ٥ ثوانٍ للخطابات، وتقليب النوتات بمقدار نصف شاشة حسب سرعة الإيقاع (BPM) وعدد النبضات، وتكرار المقاطع بين A وB للتمرين، أو مزامنة عمودين حسب التقدم.",
     "Free · Local privacy": "مجاني · خصوصية محلية",
     "BPM · Half-screen paging": "BPM · نصف شاشة",
-    "Free, private, ready in seconds": "مجاني وخاص وجاهز خلال ثوانٍ"
+    "Free, private, ready in seconds": "مجاني وخاص وجاهز خلال ثوانٍ",
+    "After manual scroll or tab switch": "بعد التمرير اليدوي أو تبديل علامة التبويب",
+    "Pause playback": "إيقاف التمرير مؤقتًا",
+    "Hold & auto-resume": "انتظار ثم استئناف تلقائي",
+    "Holding for manual scroll…": "بانتظار انتهاء التمرير اليدوي…",
+    "Page hidden. Resumes when you return.": "الصفحة مخفية. يُستأنف التمرير عند العودة.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "ينتظر أثناء التمرير اليدوي ويستأنف تلقائيًا بعد التوقف أو عند العودة للتبويب. تُحفظ الإعدادات محليًا.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "يتيح خيار «انتظار ثم استئناف تلقائي» إيقاف التمرير مؤقتًا أثناء لمس الصفحة أو تمريرها يدويًا، ثم استئنافه تلقائيًا بعد استقرار الصفحة أو عند العودة إلى علامة التبويب."
   },
   "hi": {
     "Ready": "तैयार",
@@ -3547,7 +3610,14 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "हाँ। भाषण के लिए 3 या 5 सेकंड के काउंटडाउन के साथ क्षैतिज गाइड रेखा दिखाएँ, BPM और प्रति पृष्ठ बीट से स्वरलिपि को आधी स्क्रीन आगे बढ़ाएँ, अभ्यास के लिए A–B खंड दोहराएँ, या दो कॉलम को प्रगति से सिंक करें।",
     "Free · Local privacy": "मुफ़्त · स्थानीय गोपनीयता",
     "BPM · Half-screen paging": "BPM · आधी स्क्रीन",
-    "Free, private, ready in seconds": "मुफ़्त, निजी और सेकंडों में तैयार"
+    "Free, private, ready in seconds": "मुफ़्त, निजी और सेकंडों में तैयार",
+    "After manual scroll or tab switch": "खुद स्क्रोल करने या टैब बदलने के बाद",
+    "Pause playback": "स्क्रोल को विराम दें",
+    "Hold & auto-resume": "रुकें और स्वतः जारी रखें",
+    "Holding for manual scroll…": "हाथ से स्क्रोल रुकने की प्रतीक्षा…",
+    "Page hidden. Resumes when you return.": "पेज छिपा है। वापस आने पर स्वतः जारी रहेगा।",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "खुद स्क्रोल करते समय रुकता है और रुकने या टैब पर लौटने पर स्वतः जारी रहता है। सेटिंग्स इसी डिवाइस पर रहती हैं।",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "वैकल्पिक «रुकें और स्वतः जारी रखें» सेटिंग पेज छूने या स्वाइप करने के दौरान स्क्रोल को रोके रखती है और स्क्रोल थमने या टैब पर लौटने पर उसी गति व दिशा में स्वतः जारी रखती है।"
   },
   "ru": {
     "Ready": "Готово",
@@ -3902,6 +3972,13 @@
     "Yes. Show a horizontal reading guide line with a 3- or 5-second startup countdown for scripts, advance scores by half a screen using BPM and beats per page, loop A–B sections for practice, or sync two columns by scroll progress.": "Да. Для сценариев можно включить горизонтальную линию чтения и отсчёт 3 или 5 секунд, для нот — сдвиг на пол-экрана по темпу BPM и долям на страницу, а также цикл A–B для репетиций и синхронизацию двух колонок по прогрессу.",
     "Free · Local privacy": "Бесплатно · Локально и приватно",
     "BPM · Half-screen paging": "BPM · Пол-экрана",
-    "Free, private, ready in seconds": "Бесплатно, приватно и сразу готово"
+    "Free, private, ready in seconds": "Бесплатно, приватно и сразу готово",
+    "After manual scroll or tab switch": "После ручной прокрутки или смены вкладки",
+    "Pause playback": "Поставить на паузу",
+    "Hold & auto-resume": "Подождать и продолжить",
+    "Holding for manual scroll…": "Ожидание конца ручной прокрутки…",
+    "Page hidden. Resumes when you return.": "Страница скрыта. Продолжится при возврате.",
+    "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Ждёт во время ручной прокрутки и продолжает после остановки или возврата на вкладку. Настройки хранятся локально.",
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Необязательный режим «Подождать и продолжить» временно удерживает автопрокрутку во время касания или ручного свайпа и автоматически возобновляет её после остановки движения или возврата на вкладку."
   }
 }
