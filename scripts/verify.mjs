@@ -62,14 +62,14 @@ for (const { id } of config.locales) {
         const android = schema['@graph'].find(item => item['@id'] === release.origin + '/#android-app');
         assert(android, 'Missing Android SoftwareApplication schema');
         assert.equal(android.softwareVersion, release.android.version);
-        assert.equal(android.downloadUrl, release.origin + release.android.apk);
+        assert.equal(android.downloadUrl, new URL(release.android.apk, release.origin).href);
         assert(html.includes(`href="${release.android.apk}"`));
       }
       if (release.windows?.exe) {
         const win = schema['@graph'].find(item => item['@id'] === release.origin + '/#windows-app');
         assert(win, 'Missing Windows SoftwareApplication schema');
         assert.equal(win.softwareVersion, release.windows.version);
-        assert.equal(win.downloadUrl, release.origin + release.windows.exe);
+        assert.equal(win.downloadUrl, new URL(release.windows.exe, release.origin).href);
         assert(html.includes(`href="${release.windows.exe}"`));
       }
       for (const feature of ios.featureList) assert(html.includes(`<li>${esc(feature)}</li>`), 'Schema features must be visible');
@@ -106,8 +106,11 @@ assert.deepEqual([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]), can
 assert((await readFile(new URL('dist/robots.txt', root), 'utf8')).includes(`Sitemap: ${release.origin}/sitemap.xml`));
 const legacyDownloads = Object.entries(release.legacyDownloads ?? {});
 for (const [from, to] of legacyDownloads) {
-  assert.match(from, /^\/downloads\/ScrollCadence-[\d.]+\.dmg$/);
-  assert(to.startsWith('https://github.com/qq345386817/scroll-cadence/releases/download/'));
+  assert.match(from, /^\/downloads\/ScrollCadence-[\d.]+(?:-[a-z]+)?\.(?:dmg|apk|exe)$/);
+  assert(
+    to.startsWith('https://github.com/qq345386817/scroll-cadence/releases/download/') ||
+    to.startsWith('https://dl.scroll-cadence.luopeike.com/')
+  );
 }
 assert.equal(await readFile(new URL('dist/_redirects', root), 'utf8'), '/ /en-US/ 301\n' + legacyDownloads.map(([from,to])=>`${from} ${to} 301\n`).join(''));
 const index = await readFile(new URL('dist/llms.txt', root), 'utf8');
@@ -121,21 +124,33 @@ for (const file of await readdir(new URL('public/', root))) {
 }
 const expectedDownloads = [
   release.macOS.dmg.split('/').pop(),
-  ...(release.android?.apk ? [release.android.apk.split('/').pop()] : []),
-  ...(release.windows?.exe ? [release.windows.exe.split('/').pop()] : []),
+  ...(release.android?.apk?.startsWith('/downloads/') ? [release.android.apk.split('/').pop()] : []),
+  ...(release.windows?.exe?.startsWith('/downloads/') ? [release.windows.exe.split('/').pop()] : []),
 ].sort();
-assert.deepEqual((await readdir(new URL('dist/downloads/', root))).sort(), expectedDownloads, 'Publish only the configured downloads');
+assert.deepEqual((await readdir(new URL('dist/downloads/', root))).sort(), expectedDownloads, 'Publish only the configured local downloads');
 const dmg = await readFile(new URL('dist' + release.macOS.dmg, root));
 assert.equal(dmg.byteLength, release.macOS.bytes, 'Displayed DMG size matches the download');
 assert.equal(createHash('sha256').update(dmg).digest('hex'), release.macOS.sha256, 'Download matches the published checksum');
 if (release.android?.apk) {
-  const apk = await readFile(new URL('dist' + release.android.apk, root));
-  assert.equal(apk.byteLength, release.android.bytes, 'Displayed APK size matches the download');
-  assert.equal(createHash('sha256').update(apk).digest('hex'), release.android.sha256, 'APK download matches the published checksum');
+  if (release.android.apk.startsWith('https://')) {
+    assert(release.android.apk.startsWith('https://dl.scroll-cadence.luopeike.com/'), 'Android APK must be hosted on R2 custom domain');
+    assert.match(release.android.sha256, /^[a-f0-9]{64}$/);
+    assert(release.android.bytes > 0);
+  } else {
+    const apk = await readFile(new URL('dist' + release.android.apk, root));
+    assert.equal(apk.byteLength, release.android.bytes, 'Displayed APK size matches the download');
+    assert.equal(createHash('sha256').update(apk).digest('hex'), release.android.sha256, 'APK download matches the published checksum');
+  }
 }
 if (release.windows?.exe) {
-  const exe = await readFile(new URL('dist' + release.windows.exe, root));
-  assert.equal(exe.byteLength, release.windows.bytes, 'Displayed EXE size matches the download');
-  assert.equal(createHash('sha256').update(exe).digest('hex'), release.windows.sha256, 'EXE download matches the published checksum');
+  if (release.windows.exe.startsWith('https://')) {
+    assert(release.windows.exe.startsWith('https://dl.scroll-cadence.luopeike.com/'), 'Windows EXE must be hosted on R2 custom domain');
+    assert.match(release.windows.sha256, /^[a-f0-9]{64}$/);
+    assert(release.windows.bytes > 0);
+  } else {
+    const exe = await readFile(new URL('dist' + release.windows.exe, root));
+    assert.equal(exe.byteLength, release.windows.bytes, 'Displayed EXE size matches the download');
+    assert.equal(createHash('sha256').update(exe).digest('hex'), release.windows.sha256, 'EXE download matches the published checksum');
+  }
 }
-console.log('Verified 33 localized pages, absolute reciprocal hreflang, canonical URLs, unique descriptions, structured data, FAQ, hashed assets, sitemap, robots, verification files, optional llms index, DMG, Android APK and Windows EXE checksums.');
+console.log('Verified 33 localized pages, absolute reciprocal hreflang, canonical URLs, unique descriptions, structured data, FAQ, hashed assets, sitemap, robots, verification files, optional llms index, DMG checksum, and Cloudflare R2 Android/Windows release metadata.');

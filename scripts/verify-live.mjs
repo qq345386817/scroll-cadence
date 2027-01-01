@@ -55,6 +55,21 @@ if (release.windows?.exe) {
     assert.equal(digest, release.windows.sha256, 'Public Windows EXE checksum mismatch');
   });
 }
+if (release.windows?.portableURL && release.windows?.portableSha256) {
+  await retry(async () => {
+    const response = await get(release.windows.portableURL);
+    const digest = createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+    assert.equal(digest, release.windows.portableSha256, 'Public Windows portable EXE checksum mismatch');
+  });
+}
+for (const [from, to] of Object.entries(release.legacyDownloads ?? {})) {
+  if (!to.startsWith('https://dl.scroll-cadence.luopeike.com/')) continue;
+  await retry(async () => {
+    const response = await fetch(new URL(from, origin), { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
+    assert.equal(response.status, 301, `${from} should 301 redirect to R2`);
+    assert.equal(response.headers.get('location'), to);
+  });
+}
 await retry(async () => {
   const response = await fetch(origin + '/', { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
   assert.equal(response.status, 301);

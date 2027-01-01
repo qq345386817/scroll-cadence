@@ -40,10 +40,25 @@ async function prepareAsset(label, relativePath, expectedSha256, artifactURL, pa
   console.log(`Downloaded and verified release ${label} (${bytes.length} bytes).`);
 }
 
+function verifyExternalR2(label, urlString, expectedSha256) {
+  const url = new URL(urlString);
+  assert.equal(url.origin, 'https://dl.scroll-cadence.luopeike.com', `Unexpected ${label} R2 origin: ${url.origin}`);
+  assert.match(expectedSha256, /^[a-f0-9]{64}$/, `Invalid ${label} SHA-256`);
+  console.log(`${label} is served directly from Cloudflare R2 (${url.href}).`);
+}
+
 await prepareAsset('DMG', release.macOS.dmg, release.macOS.sha256, release.macOS.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.dmg$/);
 if (release.android?.apk) {
-  await prepareAsset('APK', release.android.apk, release.android.sha256, release.android.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.apk$/);
+  if (release.android.apk.startsWith('https://')) {
+    verifyExternalR2('APK', release.android.apk, release.android.sha256);
+  } else {
+    await prepareAsset('APK', release.android.apk, release.android.sha256, release.android.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.apk$/);
+  }
 }
 if (release.windows?.exe) {
-  await prepareAsset('EXE', release.windows.exe, release.windows.sha256, release.windows.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.exe$/);
+  if (release.windows.exe.startsWith('https://')) {
+    verifyExternalR2('EXE', release.windows.exe, release.windows.sha256);
+  } else {
+    await prepareAsset('EXE', release.windows.exe, release.windows.sha256, release.windows.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.exe$/);
+  }
 }

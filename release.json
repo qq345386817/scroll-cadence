@@ -2,7 +2,9 @@
   "version": "1.0.1",
   "origin": "https://scroll-cadence.luopeike.com",
   "legacyDownloads": {
-    "/downloads/ScrollCadence-1.0.0.dmg": "https://github.com/qq345386817/scroll-cadence/releases/download/desktop-v1.0.0-build10/ScrollCadence-1.0.0.dmg"
+    "/downloads/ScrollCadence-1.0.0.dmg": "https://github.com/qq345386817/scroll-cadence/releases/download/desktop-v1.0.0-build10/ScrollCadence-1.0.0.dmg",
+    "/downloads/ScrollCadence-1.2.0.apk": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0.apk",
+    "/downloads/ScrollCadence-1.2.0-setup.exe": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0-setup.exe"
   },
   "macOS": {
     "dmg": "/downloads/ScrollCadence-1.0.1.dmg",
@@ -46,8 +48,8 @@
     "version": "1.2.0",
     "build": "16",
     "minimumOS": "8.0",
-    "apk": "/downloads/ScrollCadence-1.2.0.apk",
-    "artifactURL": "https://github.com/qq345386817/scroll-cadence/releases/download/android-v1.2.0-build16/ScrollCadence-1.2.0.apk",
+    "apk": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0.apk",
+    "latestURL": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-latest.apk",
     "sha256": "88362eca468d11134d0295842a0dfe2b2e7413c71ee34616e5d42c23820d8926",
     "bytes": 1713345,
     "applicationId": "com.luopeike.scrollcadence.direct"
@@ -60,9 +62,11 @@
     "architectures": [
       "x86_64"
     ],
-    "exe": "/downloads/ScrollCadence-1.2.0-setup.exe",
-    "portableURL": "https://github.com/qq345386817/scroll-cadence/releases/download/windows-v1.2.0-build16/ScrollCadence-1.2.0-portable.exe",
-    "artifactURL": "https://github.com/qq345386817/scroll-cadence/releases/download/windows-v1.2.0-build16/ScrollCadence-1.2.0-setup.exe",
+    "exe": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0-setup.exe",
+    "latestURL": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-latest-setup.exe",
+    "portableURL": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0-portable.exe",
+    "portableSha256": "c7fb59df7e168c65d0aaf387f74ece4f68c91248db651b2989edb2a6d3efcf74",
+    "portableBytes": 10045952,
     "sha256": "3cbb7a59bf37b9698429551bb1e7e541d1c2338ce4d15449b7b399803156cbfe",
     "bytes": 2318382
   }

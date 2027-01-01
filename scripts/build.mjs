@@ -58,13 +58,13 @@ if (release.macOS?.dmg) {
  await mkdir(out+'downloads', {recursive:true});
  await cp(root+dmg.slice(1), out+dmg.slice(1));
 }
-if (release.android?.apk) {
+if (release.android?.apk?.startsWith('/downloads/')) {
  const apk = release.android.apk;
  if (!/^\/downloads\/[A-Za-z0-9._-]+\.apk$/.test(apk)) throw Error('Invalid release APK path');
  await mkdir(out+'downloads', {recursive:true});
  await cp(root+apk.slice(1), out+apk.slice(1));
 }
-if (release.windows?.exe) {
+if (release.windows?.exe?.startsWith('/downloads/')) {
  const exe = release.windows.exe;
  if (!/^\/downloads\/[A-Za-z0-9._-]+\.exe$/.test(exe)) throw Error('Invalid release EXE path');
  await mkdir(out+'downloads', {recursive:true});
@@ -95,15 +95,17 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const foot = `<footer class="wrap"><div class="privacy-line"><svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z"></path><path d="m8 12 3 3 5-6"></path></svg><div><strong>${t('Your page stays on your device.')}</strong><p>${t('No accounts. No analytics. Settings stored locally.')}</p></div></div><nav aria-label="${t('Footer navigation')}">${nav}</nav></footer>`;
  const install = (key, title, extra = '') => `<a class="link-button" data-platform="${key}" href="${esc(release[key].storeURL ?? release[key].appStoreURL ?? release[key].dmg ?? release[key].exe ?? release[key].apk)}"${extra}>${title}</a>`;
  const macDownload = install('macOS', t('Download standalone macOS app'), ' download');
- const windowsDownload = release.windows?.exe ? install('windows', t('Download for Windows'), ' download') : '';
- const androidDownload = release.android?.apk ? install('android', t('Download Android APK'), ' download') : '';
+ const windowsDownload = release.windows?.exe ? install('windows', t('Download for Windows'), ' download rel="noopener"') : '';
+ const windowsPortable = release.windows?.portableURL ? `<a class="link-button" href="${esc(release.windows.portableURL)}" download rel="noopener">${t('Download Windows portable EXE')}</a>` : '';
+ const androidDownload = release.android?.apk ? install('android', t('Download Android APK'), ' download rel="noopener"') : '';
  const chromeDownload = install('chrome', t('Get it on the Chrome Web Store'));
  const edgeDownload = install('edge', t('Get it on Microsoft Edge Add-ons'));
  const iosDownload = install('iOS', esc(copy.iosDownload));
  const macStore = install('SafariMac', t('Safari on Mac'));
- const dmgDetails = `<details class="download-details"><summary>${t('DMG details and checksum')}</summary><p>${t('Signed and notarized DMG · macOS 14+ · Apple silicon & Intel')}</p><p>${t('Requires Accessibility access to scroll in other apps.')}</p><p>${esc(release.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.macOS.bytes / 1e6)}</p><p>SHA-256 <code dir="ltr">${release.macOS.sha256}</code></p></details>`;
- const winDetails = release.windows?.exe ? `<details class="download-details"><summary>${t('EXE details and checksum')}</summary><p>${t('Windows 10/11 (x64) · NSIS installer · General & background window scroll')}</p><p>${esc(release.windows.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.windows.bytes / 1e6)}</p><p>SHA-256 <code dir="ltr">${release.windows.sha256}</code></p></details>` : '';
- const apkDetails = release.android?.apk ? `<details class="download-details"><summary>${t('APK details and checksum')}</summary><p>${t('Signed Android APK · Android 8.0+ · Reader & global floating scroll')}</p><p>${esc(release.android.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.android.bytes / 1e6)}</p><p>SHA-256 <code dir="ltr">${release.android.sha256}</code></p></details>` : '';
+ const copyHashButton = sha => `<button type="button" class="copy-hash" data-copy="${esc(sha)}" aria-label="${t('Copy SHA-256 checksum')}" title="${t('Copy SHA-256 checksum')}"><svg class="icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button>`;
+ const dmgDetails = `<details class="download-details"><summary>${t('DMG details and checksum')}</summary><p>${t('Signed and notarized DMG · macOS 14+ · Apple silicon & Intel')}</p><p>${t('Requires Accessibility access to scroll in other apps.')}</p><p>${esc(release.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.macOS.bytes / 1e6)}</p><p class="hash-row">SHA-256 <code dir="ltr">${release.macOS.sha256}</code>${copyHashButton(release.macOS.sha256)}</p></details>`;
+ const winDetails = release.windows?.exe ? `<details class="download-details"><summary>${t('EXE details and checksum')}</summary><p>${t('Windows 10/11 (x64) · NSIS installer · General & background window scroll')}</p><p>${esc(release.windows.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.windows.bytes / 1e6)}</p><p class="hash-row">SHA-256 <code dir="ltr">${release.windows.sha256}</code>${copyHashButton(release.windows.sha256)}</p></details>` : '';
+ const apkDetails = release.android?.apk ? `<details class="download-details"><summary>${t('APK details and checksum')}</summary><p>${t('Signed Android APK · Android 8.0+ · Reader & global floating scroll')}</p><p>${esc(release.android.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.android.bytes / 1e6)}</p><p class="hash-row">SHA-256 <code dir="ltr">${release.android.sha256}</code>${copyHashButton(release.android.sha256)}</p></details>` : '';
  const mobileRequirements = format(t('Requires {0} or {1}'), {
    0: `<bdi dir="ltr">iOS ${esc(release.iOS.minimumOS)}+</bdi>`,
    1: `<bdi dir="ltr">iPadOS ${esc(release.iOS.minimumOS)}+</bdi>`
@@ -123,6 +125,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const preview = `<section class="demo-stage" id="demo" tabindex="-1" aria-labelledby="demo-heading">
    <h2 id="demo-heading" class="sr-only">${t('Local scrolling demo')}</h2>
    <div class="reader">
+     <svg class="sc-lens-svg" width="0" height="0" aria-hidden="true"><defs><filter id="sc-liquid-lens" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.014 0.028" numOctaves="2" seed="7" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
      <div class="reading" tabindex="0" role="region" aria-label="${t('Local scrolling demo')}"><div class="reading-content">
        ${readingPage(t('A little room to read'), paragraphs)}
        ${readingPage(t('Your reading pace'), [catalog[locale.id]['Set a comfortable pace. Let the words move while your attention stays with the story.'], copy.pagingAnswer], true)}
@@ -178,7 +181,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
        + article(['In Safari’s page menu, enable ScrollCadence under Manage Extensions, then open ScrollCadence. Access applies to the current page when you invoke it.','Choose the full page or an inner area, set direction and mode, then Start. The floating bar lets you pause or stop anytime.','Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.']) },
      { id:'safari-mac', title:t('Safari on Mac'), content:macStore + article(['The Mac Safari edition scrolls Safari webpages only and does not require Accessibility access. The native macOS DMG edition is a separate app.','Open Safari → Settings → Extensions and enable ScrollCadence.','Open a regular webpage in Safari, then choose ScrollCadence in the toolbar. Allow access to the current website when asked.']) + (release.SafariMac.pendingVersion ? `<p>${esc(format(copy.macReview,{version:release.SafariMac.pendingVersion}))}</p>` : '') },
      { id:'native-mac', title:t('Install the macOS app'), content:macDownload + dmgDetails + article(['Open the downloaded DMG, drag ScrollCadence to Applications, then launch it and grant Accessibility access when prompted.','After updating the native macOS edition, macOS may ask you to grant Accessibility access again.']) },
-     ...(release.windows?.exe ? [{ id:'native-windows', title:t('Install the Windows app'), content:windowsDownload + winDetails + paragraph('Run the downloaded installer on Windows 10 or Windows 11 (x64). No extra runtime or special permission is needed for standard apps; if Windows SmartScreen warns about an unsigned app, choose More info → Run anyway. A portable executable is also available on GitHub Releases.') }] : []),
+     ...(release.windows?.exe ? [{ id:'native-windows', title:t('Install the Windows app'), content:`<div class="hero-actions" style="justify-content:flex-start">${windowsDownload}${windowsPortable}</div>` + winDetails + paragraph('Run the downloaded installer on Windows 10 or Windows 11 (x64). No extra runtime or special permission is needed for standard apps; if Windows SmartScreen warns about an unsigned app, choose More info → Run anyway. A standalone portable executable is also available.') }] : []),
      ...(release.android?.apk ? [{ id:'android', title:t('Install the Android app'), content:androidDownload + apkDetails + paragraph('Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.') }] : []),
      { id:'windows', title:'macOS', content:`${article(['Requires Accessibility access to scroll in other apps.','After Start, activate the target app and keep the pointer over its content. Moving the pointer, changing apps or covering the window pauses. One pointer session at a time; use fixed mode for multiple windows. Boundaries cannot be detected reliably. Adjust input to the content; a paged input is not a native screenful.','Open a document or list in the target app, then refresh. Only writable scrollbars appear; scanning does not activate windows.','Speed is relative to the scrollbar range. On-screen movement depends on content length.'])}<p>${t('Global stop shortcut')} · ${t('Help & permissions')}</p>` },
      { id:'chrome', title:'Chrome', content:chromeDownload + paragraph('Use the same four directions, continuous speed, and timed pages in your active Chrome tab.') },
