@@ -20,6 +20,7 @@ const availability = id => [
  release.iOS.status === 'available' && format(seo[id].iosAvailable, {version:release.iOS.version}),
  release.iOS.pendingVersion && format(seo[id].iosReview, {version:release.iOS.pendingVersion}),
  release.SafariMac.pendingVersion && format(seo[id].macReview, {version:release.SafariMac.pendingVersion}),
+ release.android?.apk && catalog[id]['Signed Android APK · Android 8.0+ · Reader & global floating scroll'],
  ...Object.keys(browserStores).map(key => storeAvailability(id,key)),
 ].filter(Boolean);
 const out = root+'dist/';
@@ -56,6 +57,12 @@ if (release.macOS?.dmg) {
  await mkdir(out+'downloads', {recursive:true});
  await cp(root+dmg.slice(1), out+dmg.slice(1));
 }
+if (release.android?.apk) {
+ const apk = release.android.apk;
+ if (!/^\/downloads\/[A-Za-z0-9._-]+\.apk$/.test(apk)) throw Error('Invalid release APK path');
+ await mkdir(out+'downloads', {recursive:true});
+ await cp(root+apk.slice(1), out+apk.slice(1));
+}
 const esc = s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 for (const locale of config.locales) for (const page of ['home','help','privacy']) {
  const copy = seo[locale.id];
@@ -79,13 +86,15 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const mark = `<img class="mark" src="/assets/app-icon.png" width="44" height="44" alt="">`;
  const header = `<header><div class="wrap nav"><a class="brand" href="${href('home')}">${mark}ScrollCadence</a><nav aria-label="${t('Main navigation')}">${page === 'home' ? `<a class="nav-demo" href="#demo">${t('Explore the controls')}</a>` : ''}${nav}</nav></div></header>`;
  const foot = `<footer class="wrap"><div class="privacy-line"><svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z"></path><path d="m8 12 3 3 5-6"></path></svg><div><strong>${t('Your page stays on your device.')}</strong><p>${t('No accounts. No analytics. Settings stored locally.')}</p></div></div><nav aria-label="${t('Footer navigation')}">${nav}</nav></footer>`;
- const install = (key, title, extra = '') => `<a class="link-button" data-platform="${key}" href="${esc(release[key].storeURL ?? release[key].appStoreURL ?? release[key].dmg)}"${extra}>${title}</a>`;
+ const install = (key, title, extra = '') => `<a class="link-button" data-platform="${key}" href="${esc(release[key].storeURL ?? release[key].appStoreURL ?? release[key].dmg ?? release[key].apk)}"${extra}>${title}</a>`;
  const macDownload = install('macOS', t('Download standalone macOS app'), ' download');
+ const androidDownload = release.android?.apk ? install('android', t('Download Android APK'), ' download') : '';
  const chromeDownload = install('chrome', t('Get it on the Chrome Web Store'));
  const edgeDownload = install('edge', t('Get it on Microsoft Edge Add-ons'));
  const iosDownload = install('iOS', esc(copy.iosDownload));
  const macStore = install('SafariMac', t('Safari on Mac'));
  const dmgDetails = `<details class="download-details"><summary>${t('DMG details and checksum')}</summary><p>${t('Signed and notarized DMG · macOS 14+ · Apple silicon & Intel')}</p><p>${t('Requires Accessibility access to scroll in other apps.')}</p><p>${esc(release.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.macOS.bytes / 1e6)}</p><p>SHA-256 <code dir="ltr">${release.macOS.sha256}</code></p></details>`;
+ const apkDetails = release.android?.apk ? `<details class="download-details"><summary>${t('APK details and checksum')}</summary><p>${t('Signed Android APK · Android 8.0+ · Reader & global floating scroll')}</p><p>${esc(release.android.version)} · ${new Intl.NumberFormat(locale.id, {style:'unit', unit:'megabyte', maximumFractionDigits:2}).format(release.android.bytes / 1e6)}</p><p>SHA-256 <code dir="ltr">${release.android.sha256}</code></p></details>` : '';
  const mobileRequirements = format(t('Requires {0} or {1}'), {
    0: `<bdi dir="ltr">iOS ${esc(release.iOS.minimumOS)}+</bdi>`,
    1: `<bdi dir="ltr">iPadOS ${esc(release.iOS.minimumOS)}+</bdi>`
@@ -126,11 +135,12 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const icon = path => `<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;
  const laptop = icon('<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M1 21h22"/>');
  const compass = icon('<circle cx="12" cy="12" r="9.5"/><path d="m16 7-2.5 6.5L7 17l3-7Z"/>');
+ const phoneIcon = icon('<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/>');
  const browser = icon('<rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M3 9h18M6 6.5h1"/>');
  body=`<main id="main" tabindex="-1"><section class="launch"><div class="intro wrap">
    <h1>${esc(copy.heading)}</h1><p class="lead">${t('Automatic scrolling for macOS, Safari, and Chrome.')}</p>
-   <div class="hero-actions">${macDownload}${iosDownload}${chromeDownload}</div>
-   <div class="hero-notes">${dmgDetails}<p class="preview">${mobileRequirements} · <a href="${href('help')}#safari-mac">${t('Safari on Mac')}</a> · <a href="${esc(release.edge.storeURL)}">Microsoft Edge</a></p></div></div>
+   <div class="hero-actions">${macDownload}${iosDownload}${androidDownload}${chromeDownload}</div>
+   <div class="hero-notes">${dmgDetails}${apkDetails}<p class="preview">${mobileRequirements} · <a href="${href('help')}#safari-mac">${t('Safari on Mac')}</a> · <a href="${esc(release.edge.storeURL)}">Microsoft Edge</a></p></div></div>
    ${preview}</section>
    <section class="features" id="safari-controls"><div class="wrap feature-layout"><div>
      <h2>${esc(copy.featuresHeading)}</h2><p>${esc(metadata.summary)}</p>
@@ -143,6 +153,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
    <div class="wrap support"><section class="platforms"><h2>${t('Guide')}</h2>
    ${platform(laptop,'macOS','Scroll in the foreground under your pointer, or use fixed mode for supported background windows.','native-mac')}
    ${platform(compass,esc(copy.safariHeading),'Automatic scrolling on webpages you authorize, with controls that stay close to your reading.','safari-ios')}
+   ${release.android?.apk ? platform(phoneIcon,'Android','Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.','android') : ''}
    ${platform(browser,'Chrome','Use the same four directions, continuous speed, and timed pages in your active Chrome tab.','chrome')}</section>
    <section id="faq"><h2>${t('Frequently asked questions')}</h2>
    ${localizedFAQ.map(({question,answers})=>`<details><summary>${esc(question)}</summary><div class="answer">${answers.map(answer=>`<p>${esc(answer)}</p>`).join('')}</div></details>`).join('')}
@@ -156,13 +167,14 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
        + article(['In Safari’s page menu, enable ScrollCadence under Manage Extensions, then open ScrollCadence. Access applies to the current page when you invoke it.','Choose the full page or an inner area, set direction and mode, then Start. The floating bar lets you pause or stop anytime.','Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.']) },
      { id:'safari-mac', title:t('Safari on Mac'), content:macStore + article(['The Mac Safari edition scrolls Safari webpages only and does not require Accessibility access. The native macOS DMG edition is a separate app.','Open Safari → Settings → Extensions and enable ScrollCadence.','Open a regular webpage in Safari, then choose ScrollCadence in the toolbar. Allow access to the current website when asked.']) + (release.SafariMac.pendingVersion ? `<p>${esc(format(copy.macReview,{version:release.SafariMac.pendingVersion}))}</p>` : '') },
      { id:'native-mac', title:t('Install the macOS app'), content:macDownload + dmgDetails + article(['Open the downloaded DMG, drag ScrollCadence to Applications, then launch it and grant Accessibility access when prompted.','After updating the native macOS edition, macOS may ask you to grant Accessibility access again.']) },
+     ...(release.android?.apk ? [{ id:'android', title:t('Install the Android app'), content:androidDownload + apkDetails + paragraph('Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.') }] : []),
      { id:'windows', title:'macOS', content:`${article(['Requires Accessibility access to scroll in other apps.','After Start, activate the target app and keep the pointer over its content. Moving the pointer, changing apps or covering the window pauses. One pointer session at a time; use fixed mode for multiple windows. Boundaries cannot be detected reliably. Adjust input to the content; a paged input is not a native screenful.','Open a document or list in the target app, then refresh. Only writable scrollbars appear; scanning does not activate windows.','Speed is relative to the scrollbar range. On-screen movement depends on content length.'])}<p>${t('Global stop shortcut')} · ${t('Help & permissions')}</p>` },
      { id:'chrome', title:'Chrome', content:chromeDownload + paragraph('Use the same four directions, continuous speed, and timed pages in your active Chrome tab.') },
      { id:'edge', title:'Microsoft Edge', content:edgeDownload },
      { id:'features', title:esc(copy.featuresHeading), content:`<p>${esc(metadata.summary)}</p><ul>${metadata.features.map(feature=>`<li>${esc(feature)}</li>`).join('')}</ul>` },
      { id:'permissions', title:t('Permissions and safety stops'), content:article(['Background support depends on the target app’s Accessibility interface. Minimizing, hiding, revoking access or manual wheel input pauses scrolling.','Only scroll settings are saved locally. No account, analytics or content uploads. Manual scrolling or switching tabs pauses; resume when you return.','Browser system pages, some PDFs, canvases and cross-origin frames may be unsupported. This app does not scroll other apps.']) }
    ] : [
-     { id:'device', title:t('Data handled on your device'), content:article(['The macOS app uses window titles, app identities, bounds and scrollbar positions to identify selected targets. It observes manual wheel input to pause sessions and registers a stop shortcut. It does not record keystrokes or screen images.','The extensions inspect scrollable element geometry and page visibility to operate the area you choose. They use activeTab, scripting and local storage. They do not upload page text, browsing history or scroll activity.']) },
+     { id:'device', title:t('Data handled on your device'), content:article(['The macOS app uses window titles, app identities, bounds and scrollbar positions to identify selected targets. It observes manual wheel input to pause sessions and registers a stop shortcut. It does not record keystrokes or screen images.','The extensions inspect scrollable element geometry and page visibility to operate the area you choose. They use activeTab, scripting and local storage. They do not upload page text, browsing history or scroll activity.','On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.']) },
      { id:'storage', title:t('Storage, deletion and network requests'), content:article(['Scroll settings stay in app preferences or the browser’s local extension storage. Clear app data or remove the extension to delete them. No account, advertising SDK, analytics service or telemetry endpoint is included.','This website uses no analytics, cookies or remote fonts. Your hosting provider may process ordinary request logs. External webpages you open, such as an example page, follow their own privacy policies.']) }
    ];
    const title = t(guide ? 'Guide' : 'Privacy policy');
@@ -186,6 +198,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  ];
  if(page==='home' && release.macOS?.dmg) graph.push({'@type':'SoftwareApplication','@id':release.origin+'/#desktop-app',name:'ScrollCadence',applicationCategory:'UtilitiesApplication',operatingSystem:'macOS 14 or later',softwareVersion:release.version,url:canonical,downloadUrl:absolute(release.macOS.dmg),image:absolute('/assets/app-icon.png'),description:catalog[locale.id]['Scroll in the foreground under your pointer, or use fixed mode for supported background windows.']});
  if(page==='home' && release.iOS.status==='available') graph.push({'@type':'SoftwareApplication','@id':release.origin+'/#ios-safari',name:'ScrollCadence',alternateName:metadata.name,applicationCategory:'UtilitiesApplication',operatingSystem:`iOS ${release.iOS.minimumOS}+; iPadOS ${release.iOS.minimumOS}+`,softwareVersion:release.iOS.version,url:canonical+'#safari-controls',downloadUrl:release.iOS.appStoreURL,image:absolute('/assets/app-icon.png'),description:metadata.summary,featureList:metadata.features,offers:{'@type':'Offer',price:0,priceCurrency:'USD',url:release.iOS.appStoreURL}});
+ if(page==='home' && release.android?.apk) graph.push({'@type':'SoftwareApplication','@id':release.origin+'/#android-app',name:'ScrollCadence',applicationCategory:'UtilitiesApplication',operatingSystem:`Android ${release.android.minimumOS} or later`,softwareVersion:release.android.version,url:canonical,downloadUrl:absolute(release.android.apk),image:absolute('/assets/app-icon.png'),description:catalog[locale.id]['Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.'],offers:{'@type':'Offer',price:0,priceCurrency:'USD',url:absolute(release.android.apk)}});
  if(page==='home') graph.push({'@type':'FAQPage','@id':canonical+'#faq',mainEntity:localizedFAQ.map(({question,answers})=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answers.join('\n')}}))});
  const html=`<!doctype html><html lang="${locale.id}" dir="${locale.id === 'ar' ? 'rtl' : 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${description}"><meta property="og:type" content="website"><meta property="og:site_name" content="ScrollCadence"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${absolute('/assets/app-icon.png')}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="${absolute('/assets/app-icon.png')}"><link rel="icon" href="/assets/app-icon.png" type="image/png"><link rel="stylesheet" href="${assets['design-tokens.css']}"><link rel="stylesheet" href="${assets['site.css']}">${config.locales.map(l=>`<link rel="alternate" hreflang="${l.id}" href="${absolute(routeFor(l.id,page))}">`).join('')}<link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${absolute(routeFor(config.default,page))}">${page==='home' ? `<script src="${assets['platform.js']}"></script>` : ''}<script type="application/ld+json">${json({'@context':'https://schema.org','@graph':graph})}</script></head><body class="${page}"><a class="skip-link" href="#main">${t('Skip to content')}</a>${header}${body}${foot}${page==='home' ? `<script id="translations" type="application/json">${json(snippets)}</script><script src="${assets['engine.js']}"></script><script src="${assets['demo.js']}"></script>` : ''}<script src="${assets['site.js']}"></script></body></html>`;
  await mkdir(out+route,{recursive:true}); await writeFile(out+route+'index.html',html);
@@ -193,7 +206,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
 await writeFile(out+'index.html',`<!doctype html><html lang="en-US"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/en-US/"><title>ScrollCadence</title><a href="/en-US/">ScrollCadence — English (US)</a></html>`);
 await writeFile(out+'404.html',`<!doctype html><html lang="en-US"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found — ScrollCadence</title><link rel="stylesheet" href="${assets['design-tokens.css']}"><link rel="stylesheet" href="${assets['site.css']}"><main class="wrap document"><h1>Page not found</h1><a class="text-link" href="/en-US/">ScrollCadence home</a></main></html>`);
 await writeFile(out+'_redirects','/ /en-US/ 301\n'+Object.entries(release.legacyDownloads ?? {}).map(([from,to])=>`${from} ${to} 301\n`).join(''));
-await writeFile(out+'_headers',Object.values(assets).map(path=>`${path}\n  Cache-Control: public, max-age=31536000, immutable`).join('\n')+'\n');
+await writeFile(out+'_headers',Object.values(assets).map(path=>`${path}\n  Cache-Control: public, max-age=31536000, immutable`).join('\n')+'\n/downloads/*.apk\n  Content-Type: application/vnd.android.package-archive\n');
 console.log('Built 33 localized home/help/privacy pages. Default: en-US.');
 
 await writeFile(out+"robots.txt",`User-agent: *\nAllow: /\nSitemap: ${release.origin}/sitemap.xml\n`);
@@ -235,7 +248,7 @@ ${config.locales.map(l=>`- [${l.name}](${absolute(routeFor(l.id,'home'))}): Prod
 
 ## Downloads and discovery
 - [macOS DMG](${absolute(release.macOS.dmg)}): Signed and notarized universal app.
-- [Chrome Web Store](${release.chrome.storeURL})
+${release.android?.apk ? `- [Android APK](${absolute(release.android.apk)}): Signed Android APK (Android ${release.android.minimumOS}+, Reader & optional global floating scroll).\n` : ''}- [Chrome Web Store](${release.chrome.storeURL})
 - [Microsoft Edge Add-ons](${release.edge.storeURL})
 - [Sitemap](${release.origin}/sitemap.xml): Canonical localized HTML pages.
 

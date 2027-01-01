@@ -359,7 +359,14 @@
     "Holding for manual scroll…": "Holding for manual scroll…",
     "Page hidden. Resumes when you return.": "Page hidden. Resumes when you return.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.",
+    "Download Android APK": "Download Android APK",
+    "APK details and checksum": "APK details and checksum",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "Signed Android APK · Android 8.0+ · Reader & global floating scroll",
+    "Install the Android app": "Install the Android app",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content."
   },
   "zh-Hans": {
     "Ready": "就绪",
@@ -721,7 +728,14 @@
     "Holding for manual scroll…": "手动操作中，松手后继续…",
     "Page hidden. Resumes when you return.": "页面已隐藏，返回后自动继续",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手动滚动时暂缓，静止或返回标签页后自动继续。仅本地保存参数。",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "开启可选的“松手或返回后自动继续”后，手指触碰或滑动页面时会暂时停住，待滚动停稳或切回标签页后自动按原速度和方向继续。"
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "开启可选的“松手或返回后自动继续”后，手指触碰或滑动页面时会暂时停住，待滚动停稳或切回标签页后自动按原速度和方向继续。",
+    "Download Android APK": "下载 Android 安装包 (APK)",
+    "APK details and checksum": "APK 详情与校验和",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "已签名 Android APK · Android 8.0+ · 网页文稿阅读与全局悬浮滚屏",
+    "Install the Android app": "安装 Android 版应用",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "在 Android 设备下载并打开 APK 安装（如系统提示，请允许当前浏览器安装应用）。网页与文稿提词阅读开箱即用；仅当需要在其他应用上方使用全局悬浮滚屏时，才需开启无障碍权限。",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "打开分享的网页或本地文稿，使用连续调速、BPM 翻页、提词参考线与 A–B 循环，或在其它应用上方悬浮滚动。",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "在 Android 上，内置 WebView 阅读器仅在本地运行于你主动打开的网页或文稿中。若你在官网独立 APK 中开启可选的无障碍服务，它仅派发由你主动启动的滚动手势，绝不读取密码、个人文本或上传任何内容。"
   },
   "zh-Hant": {
     "Ready": "就緒",
@@ -1083,7 +1097,14 @@
     "Holding for manual scroll…": "手動操作中，放開後繼續…",
     "Page hidden. Resumes when you return.": "頁面已隱藏，返回後自動繼續",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手動捲動時暫緩，靜止或返回分頁後自動繼續。設定僅儲存於本機。",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "開啟可選的「放開或返回後自動繼續」後，手指觸碰或滑動頁面時會暫時停住，待捲動停穩或切回分頁後自動依原速度與方向繼續。"
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "開啟可選的「放開或返回後自動繼續」後，手指觸碰或滑動頁面時會暫時停住，待捲動停穩或切回分頁後自動依原速度與方向繼續。",
+    "Download Android APK": "下載 Android 安裝檔 (APK)",
+    "APK details and checksum": "APK 詳細資訊與校驗碼",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "已簽署 Android APK · Android 8.0+ · 網頁文稿閱讀與全域懸浮捲動",
+    "Install the Android app": "安裝 Android 版應用程式",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "在 Android 裝置下載並開啟 APK 安裝（如系統提示，請允許目前瀏覽器安裝應用程式）。網頁與文稿提詞閱讀開箱即用；僅當需要在其他應用程式上方使用全域懸浮捲動時，才需開啟輔助使用權限。",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "開啟分享的網頁或本機文稿，使用連續調速、BPM 翻頁、提詞參考線與 A–B 循環，或在其他應用程式上方懸浮捲動。",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "在 Android 上，內建 WebView 閱讀器僅在本機運行於你主動開啟的網頁或文稿中。若你在官網獨立 APK 中開啟可選的輔助使用服務，它僅派發由你主動啟動的捲動手勢，絕不讀取密碼、個人文字或上傳任何內容。"
   },
   "es": {
     "Ready": "Listo",
@@ -1445,7 +1466,14 @@
     "Holding for manual scroll…": "Esperando fin del desplazamiento manual…",
     "Page hidden. Resumes when you return.": "Página oculta. Se reanudará al volver.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Espera al desplazar manualmente y continúa al parar o volver a la pestaña. Ajustes locales.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "La opción «Esperar y reanudar solo» detiene el avance mientras tocas o deslizas la página y continúa automáticamente al parar o al volver a la pestaña."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "La opción «Esperar y reanudar solo» detiene el avance mientras tocas o deslizas la página y continúa automáticamente al parar o al volver a la pestaña.",
+    "Download Android APK": "Descargar APK para Android",
+    "APK details and checksum": "Detalles del APK y suma de verificación",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "APK de Android firmado · Android 8.0+ · Lector y barra flotante global",
+    "Install the Android app": "Instalar la app de Android",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Descarga el APK en Android, ábrelo para instalar y permite la instalación desde tu navegador si se solicita. La lectura de páginas y textos funciona de inmediato; activa Accesibilidad solo si usas la barra flotante sobre otras apps.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "Lee páginas compartidas o textos locales con velocidad continua, paginación BPM, guía y bucle A–B, o usa controles flotantes sobre otras apps.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "En Android, el lector WebView integrado se ejecuta localmente en las páginas o textos que abres. Si activas el servicio de accesibilidad opcional en el APK independiente, solo envía gestos de desplazamiento iniciados por ti y nunca lee contraseñas ni texto personal ni sube contenido."
   },
   "ja": {
     "Ready": "準備完了",
@@ -1807,7 +1835,14 @@
     "Holding for manual scroll…": "手動操作中・離すと再開…",
     "Page hidden. Resumes when you return.": "ページ非表示・戻ると自動で再開します。",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "手動操作中は待機し、停止後やタブ復帰時に自動再開します。設定は端末内に保存。",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "オプションの「操作後に自動で再開」を選ぶと、画面に触れている間や手動スクロール中は一時待機し、スクロールが止まるかタブに戻ると同じ速度・方向で自動的に再開します。"
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "オプションの「操作後に自動で再開」を選ぶと、画面に触れている間や手動スクロール中は一時待機し、スクロールが止まるかタブに戻ると同じ速度・方向で自動的に再開します。",
+    "Download Android APK": "Android 版 APK をダウンロード",
+    "APK details and checksum": "APK の詳細とチェックサム",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "署名済み Android APK・Android 8.0+・リーダー＆グローバルフローティングスクロール",
+    "Install the Android app": "Android 版アプリをインストール",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Android 端末で APK をダウンロードして開き、表示された場合はブラウザからのインストールを許可してください。ウェブ・原稿の自動スクロールはすぐ利用でき、他アプリ上のフローティングスクロールを使う場合のみユーザー補助を有効にします。",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "共有したウェブページやローカル原稿を連続速度・BPM ページ送り・ガイドライン・A–B ループで閲覧でき、他アプリ上のフローティング操作にも対応します。",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "Android 版の内蔵 WebView リーダーは、開いたページや原稿上でローカル実行されます。スタンドアロン APK で任意のユーザー補助サービスを有効にした場合も、ユーザーが開始したスクロールジェスチャーのみを実行し、パスワードや個人テキストの読み取り・送信は一切行いません。"
   },
   "ko": {
     "Ready": "준비됨",
@@ -2169,7 +2204,14 @@
     "Holding for manual scroll…": "직접 조작 중 · 멈추면 자동 재개…",
     "Page hidden. Resumes when you return.": "페이지 숨김 · 돌아오면 자동으로 계속합니다.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "직접 스크롤하는 동안 대기했다가 멈추거나 탭으로 돌아오면 자동 재개됩니다. 설정은 로컬에 저장됩니다.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "선택 옵션인 ‘조작 후 자동 재개’를 켜면 화면을 터치하거나 직접 스크롤하는 동안 잠시 멈췄다가 스크롤이 멈추거나 탭으로 돌아오면 원래 속도와 방향으로 자동 재개됩니다."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "선택 옵션인 ‘조작 후 자동 재개’를 켜면 화면을 터치하거나 직접 스크롤하는 동안 잠시 멈췄다가 스크롤이 멈추거나 탭으로 돌아오면 원래 속도와 방향으로 자동 재개됩니다.",
+    "Download Android APK": "Android APK 다운로드",
+    "APK details and checksum": "APK 정보 및 체크섬",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "서명된 Android APK · Android 8.0+ · 리더 및 전역 플로팅 스크롤",
+    "Install the Android app": "Android 앱 설치",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Android 기기에서 APK를 내려받아 열고 안내가 나오면 브라우저 설치 권한을 허용하세요. 웹페이지·원고 읽기는 바로 사용할 수 있으며, 다른 앱 위의 전역 플로팅 스크롤을 쓸 때만 접근성을 켜면 됩니다.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "공유한 웹페이지나 로컬 원고를 연속 속도, BPM 페이지 넘김, 프롬프트 가이드, A–B 반복으로 읽거나 다른 앱 위에 플로팅 컨트롤을 띄울 수 있습니다.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "Android에서는 내장 WebView 리더가 사용자가 연 웹페이지나 원고에서만 로컬로 동작합니다. 독립 APK에서 선택적 접근성 서비스를 켜더라도 사용자가 시작한 스크롤 제스처만 전송하며 비밀번호나 개인 텍스트를 읽거나 업로드하지 않습니다."
   },
   "fr": {
     "Ready": "Prêt",
@@ -2531,7 +2573,14 @@
     "Holding for manual scroll…": "En attente de la fin du défilement…",
     "Page hidden. Resumes when you return.": "Page masquée. Reprise automatique au retour.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Attend pendant le défilement manuel et reprend à l’arrêt ou au retour sur l’onglet. Réglages locaux.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "L’option « Attendre et reprendre auto. » suspend l’avancement pendant que vous touchez ou faites défiler la page, puis reprend automatiquement à l’arrêt ou au retour sur l’onglet."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "L’option « Attendre et reprendre auto. » suspend l’avancement pendant que vous touchez ou faites défiler la page, puis reprend automatiquement à l’arrêt ou au retour sur l’onglet.",
+    "Download Android APK": "Télécharger l’APK Android",
+    "APK details and checksum": "Détails de l’APK et somme de contrôle",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "APK Android signé · Android 8.0+ · Lecteur et barre flottante globale",
+    "Install the Android app": "Installer l’app Android",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Téléchargez l’APK sur Android, ouvrez-le et autorisez l’installation depuis votre navigateur si demandé. La lecture de pages et de textes fonctionne aussitôt ; n’activez l’accessibilité que pour la barre flottante sur d’autres apps.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "Lisez des pages partagées ou textes locaux avec vitesse continue, BPM, ligne guide et boucle A–B, ou affichez des contrôles flottants sur d’autres apps.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "Sur Android, le lecteur WebView intégré s’exécute localement sur les pages ou textes que vous ouvrez. Si vous activez le service d’accessibilité facultatif de l’APK autonome, il n’envoie que les gestes de défilement que vous lancez et ne lit jamais vos mots de passe ni textes personnels."
   },
   "de": {
     "Ready": "Bereit",
@@ -2893,7 +2942,14 @@
     "Holding for manual scroll…": "Wartet auf Ende des manuellen Scrollens…",
     "Page hidden. Resumes when you return.": "Seite verborgen. Setzt bei Rückkehr fort.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Wartet beim manuellen Scrollen und setzt danach oder bei Tab-Rückkehr fort. Einstellungen bleiben lokal.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Mit der Option „Halten & automatisch fortsetzen“ pausiert der Vorschub beim Berühren oder manuellen Scrollen kurz und läuft nach dem Ausrollen oder bei Tab-Rückkehr automatisch weiter."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Mit der Option „Halten & automatisch fortsetzen“ pausiert der Vorschub beim Berühren oder manuellen Scrollen kurz und läuft nach dem Ausrollen oder bei Tab-Rückkehr automatisch weiter.",
+    "Download Android APK": "Android-APK laden",
+    "APK details and checksum": "APK-Details und Prüfsumme",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "Signierte Android-APK · Android 8.0+ · Reader & globales schwebendes Scrollen",
+    "Install the Android app": "Android-App installieren",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Lade die APK auf Android herunter, öffne sie zur Installation und erlaube bei Bedarf die Installation aus dem Browser. Web- und Text-Lesen funktioniert sofort; aktiviere Bedienungshilfen nur für das globale schwebende Scrollen über anderen Apps.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "Lies geteilte Webseiten oder lokale Texte mit Tempo, BPM-Blättern, Hilfslinie und A–B-Schleife oder nutze schwebende Steuerung über anderen Apps.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "Unter Android läuft der integrierte WebView-Reader lokal auf den von dir geöffneten Seiten oder Texten. Wenn du in der eigenständigen APK optional die Bedienungshilfe aktivierst, führt sie nur von dir gestartete Scroll-Gesten aus und liest niemals Passwörter oder persönliche Texte."
   },
   "ar": {
     "Ready": "جاهز",
@@ -3255,7 +3311,14 @@
     "Holding for manual scroll…": "بانتظار انتهاء التمرير اليدوي…",
     "Page hidden. Resumes when you return.": "الصفحة مخفية. يُستأنف التمرير عند العودة.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "ينتظر أثناء التمرير اليدوي ويستأنف تلقائيًا بعد التوقف أو عند العودة للتبويب. تُحفظ الإعدادات محليًا.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "يتيح خيار «انتظار ثم استئناف تلقائي» إيقاف التمرير مؤقتًا أثناء لمس الصفحة أو تمريرها يدويًا، ثم استئنافه تلقائيًا بعد استقرار الصفحة أو عند العودة إلى علامة التبويب."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "يتيح خيار «انتظار ثم استئناف تلقائي» إيقاف التمرير مؤقتًا أثناء لمس الصفحة أو تمريرها يدويًا، ثم استئنافه تلقائيًا بعد استقرار الصفحة أو عند العودة إلى علامة التبويب.",
+    "Download Android APK": "تنزيل ملف APK لـ Android",
+    "APK details and checksum": "تفاصيل APK وقيمة التحقق",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "ملف APK موقّع لـ Android · Android 8.0+ · قارئ وتمرير عائم عام",
+    "Install the Android app": "تثبيت تطبيق Android",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "نزّل ملف APK على Android وافتحه للتثبيت واسمح بالتثبيت من المتصفح عند الطلب. تعمل قراءة الصفحات والنصوص فورًا؛ ولا يلزم تفعيل إمكانية الوصول إلا عند استخدام التمرير العائم فوق التطبيقات الأخرى.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "اقرأ الصفحات المشتركة أو النصوص المحلية بسرعة مستمرة وتقليب BPM وخط توجيه وتكرار A–B، أو اعرض شريطًا عائمًا فوق التطبيقات الأخرى.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "على Android، يعمل قارئ WebView المدمج محليًا فقط على الصفحات أو النصوص التي تفتحها. وإذا فعّلت خدمة إمكانية الوصول الاختيارية في ملف APK المستقل، فإنها تنفّذ فقط إيماءات التمرير التي تبدأها أنت ولا تقرأ أبدًا كلمات المرور أو النصوص الشخصية ولا ترفع أي محتوى."
   },
   "hi": {
     "Ready": "तैयार",
@@ -3617,7 +3680,14 @@
     "Holding for manual scroll…": "हाथ से स्क्रोल रुकने की प्रतीक्षा…",
     "Page hidden. Resumes when you return.": "पेज छिपा है। वापस आने पर स्वतः जारी रहेगा।",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "खुद स्क्रोल करते समय रुकता है और रुकने या टैब पर लौटने पर स्वतः जारी रहता है। सेटिंग्स इसी डिवाइस पर रहती हैं।",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "वैकल्पिक «रुकें और स्वतः जारी रखें» सेटिंग पेज छूने या स्वाइप करने के दौरान स्क्रोल को रोके रखती है और स्क्रोल थमने या टैब पर लौटने पर उसी गति व दिशा में स्वतः जारी रखती है।"
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "वैकल्पिक «रुकें और स्वतः जारी रखें» सेटिंग पेज छूने या स्वाइप करने के दौरान स्क्रोल को रोके रखती है और स्क्रोल थमने या टैब पर लौटने पर उसी गति व दिशा में स्वतः जारी रखती है।",
+    "Download Android APK": "Android APK डाउनलोड करें",
+    "APK details and checksum": "APK विवरण और चेकसम",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "हस्ताक्षरित Android APK · Android 8.0+ · रीडर और ग्लोबल फ़्लोटिंग स्क्रॉल",
+    "Install the Android app": "Android ऐप इंस्टॉल करें",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Android पर APK डाउनलोड कर खोलें और पूछे जाने पर ब्राउज़र से इंस्टॉल करने की अनुमति दें। वेबपेज और स्क्रिप्ट रीडर तुरंत काम करता है; अन्य ऐप्स के ऊपर फ़्लोटिंग स्क्रॉल उपयोग करने पर ही एक्सेसिबिलिटी सक्षम करें।",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "साझा किए गए वेबपेज या स्थानीय स्क्रिप्ट को निरंतर गति, BPM पेजिंग, गाइड लाइन और A–B लूप के साथ पढ़ें, या अन्य ऐप्स के ऊपर फ़्लोटिंग नियंत्रण उपयोग करें।",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "Android पर बिल्ट-इन WebView रीडर आपके द्वारा खोले गए वेबपेज या स्क्रिप्ट पर स्थानीय रूप से चलता है। यदि आप स्वतंत्र APK में वैकल्पिक एक्सेसिबिलिटी सेवा चालू करते हैं, तो यह केवल आपके द्वारा शुरू किए गए स्क्रॉल जेस्चर चलाती है और कभी पासवर्ड, निजी टेक्स्ट नहीं पढ़ती या सामग्री अपलोड नहीं करती।"
   },
   "ru": {
     "Ready": "Готово",
@@ -3979,6 +4049,13 @@
     "Holding for manual scroll…": "Ожидание конца ручной прокрутки…",
     "Page hidden. Resumes when you return.": "Страница скрыта. Продолжится при возврате.",
     "Holds during manual scrolling and resumes when idle or on tab return. Settings stay local.": "Ждёт во время ручной прокрутки и продолжает после остановки или возврата на вкладку. Настройки хранятся локально.",
-    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Необязательный режим «Подождать и продолжить» временно удерживает автопрокрутку во время касания или ручного свайпа и автоматически возобновляет её после остановки движения или возврата на вкладку."
+    "Optional “Hold & auto-resume” holds scrolling while you touch or swipe the page and resumes automatically once scrolling settles or when you return to the tab.": "Необязательный режим «Подождать и продолжить» временно удерживает автопрокрутку во время касания или ручного свайпа и автоматически возобновляет её после остановки движения или возврата на вкладку.",
+    "Download Android APK": "Скачать APK для Android",
+    "APK details and checksum": "Сведения об APK и контрольная сумма",
+    "Signed Android APK · Android 8.0+ · Reader & global floating scroll": "Подписанный APK для Android · Android 8.0+ · Чтение и плавающая прокрутка",
+    "Install the Android app": "Установка приложения Android",
+    "Download the APK on Android, open it to install, and allow installing from your browser if prompted. Webpage and script reading works immediately; enable Accessibility access only if you use global floating scroll over other apps.": "Скачайте APK на Android, откройте для установки и при запросе разрешите установку из браузера. Чтение страниц и текстов работает сразу; спец. возможности нужны только для плавающей прокрутки поверх других приложений.",
+    "Read shared webpages or local scripts with continuous speed, BPM paging, prompt guide and A–B loops, or float controls over other apps.": "Читайте открытые страницы и локальные тексты с плавной скоростью, BPM, направляющей и циклом A–B либо используйте плавающую панель поверх других приложений.",
+    "On Android, the built-in WebView reader runs locally on webpages or scripts you open. If you enable the optional Accessibility service in the standalone APK, it dispatches only user-started scroll gestures and never reads passwords, personal text or uploads content.": "На Android встроенный WebView-ридер работает локально только с открытыми вами страницами и текстами. Если в автономном APK включены необязательные спец. возможности, они выполняют только запущенные вами жесты прокрутки и никогда не читают пароли или личный текст и не отправляют данные."
   }
 }

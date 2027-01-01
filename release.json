@@ -40,5 +40,16 @@
     "status": "available",
     "version": "1.1.0",
     "storeURL": "https://microsoftedge.microsoft.com/addons/detail/scrollcadence/bdefeefhobkiebjnidhifbapdmpcmmhp"
+  },
+  "android": {
+    "status": "available",
+    "version": "1.2.0",
+    "build": "16",
+    "minimumOS": "8.0",
+    "apk": "/downloads/ScrollCadence-1.2.0.apk",
+    "artifactURL": "https://github.com/qq345386817/scroll-cadence/releases/download/android-v1.2.0-build16/ScrollCadence-1.2.0.apk",
+    "sha256": "88362eca468d11134d0295842a0dfe2b2e7413c71ee34616e5d42c23820d8926",
+    "bytes": 1713345,
+    "applicationId": "com.luopeike.scrollcadence.direct"
   }
 }

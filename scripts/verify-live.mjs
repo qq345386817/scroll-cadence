@@ -41,6 +41,13 @@ await retry(async () => {
   const digest = createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
   assert.equal(digest, release.macOS.sha256, 'Public DMG checksum mismatch');
 });
+if (release.android?.apk) {
+  await retry(async () => {
+    const response = await get(release.android.apk);
+    const digest = createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+    assert.equal(digest, release.android.sha256, 'Public Android APK checksum mismatch');
+  });
+}
 await retry(async () => {
   const response = await fetch(origin + '/', { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
   assert.equal(response.status, 301);

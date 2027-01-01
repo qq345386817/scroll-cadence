@@ -58,6 +58,13 @@ for (const { id } of config.locales) {
       assert.equal(ios.description, store.locales[id].summary);
       assert.deepEqual(ios.featureList, store.locales[id].features);
       assert.equal(ios.featureList.length, 6);
+      if (release.android?.apk) {
+        const android = schema['@graph'].find(item => item['@id'] === release.origin + '/#android-app');
+        assert(android, 'Missing Android SoftwareApplication schema');
+        assert.equal(android.softwareVersion, release.android.version);
+        assert.equal(android.downloadUrl, release.origin + release.android.apk);
+        assert(html.includes(`href="${release.android.apk}"`));
+      }
       for (const feature of ios.featureList) assert(html.includes(`<li>${esc(feature)}</li>`), 'Schema features must be visible');
       assert(html.includes(`<h1>${esc(seo[id].heading)}</h1>`));
       assert(html.includes(`<title>${esc(seo[id].title)}</title>`));
@@ -105,8 +112,14 @@ for (const url of canonicalURLs) assert(index.includes(`](${url})`));
 for (const file of await readdir(new URL('public/', root))) {
   assert.equal(await readFile(new URL(`dist/${file}`, root), 'utf8'), await readFile(new URL(`public/${file}`, root), 'utf8'));
 }
-assert.deepEqual(await readdir(new URL('dist/downloads/', root)), [release.macOS.dmg.split('/').pop()], 'Publish only the configured DMG');
+const expectedDownloads = [release.macOS.dmg.split('/').pop(), ...(release.android?.apk ? [release.android.apk.split('/').pop()] : [])].sort();
+assert.deepEqual((await readdir(new URL('dist/downloads/', root))).sort(), expectedDownloads, 'Publish only the configured downloads');
 const dmg = await readFile(new URL('dist' + release.macOS.dmg, root));
 assert.equal(dmg.byteLength, release.macOS.bytes, 'Displayed DMG size matches the download');
 assert.equal(createHash('sha256').update(dmg).digest('hex'), release.macOS.sha256, 'Download matches the published checksum');
-console.log('Verified 33 localized pages, absolute reciprocal hreflang, canonical URLs, unique descriptions, structured data, FAQ, hashed assets, sitemap, robots, verification files, optional llms index and DMG checksum.');
+if (release.android?.apk) {
+  const apk = await readFile(new URL('dist' + release.android.apk, root));
+  assert.equal(apk.byteLength, release.android.bytes, 'Displayed APK size matches the download');
+  assert.equal(createHash('sha256').update(apk).digest('hex'), release.android.sha256, 'APK download matches the published checksum');
+}
+console.log('Verified 33 localized pages, absolute reciprocal hreflang, canonical URLs, unique descriptions, structured data, FAQ, hashed assets, sitemap, robots, verification files, optional llms index, DMG and Android APK checksums.');

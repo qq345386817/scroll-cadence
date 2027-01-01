@@ -111,6 +111,7 @@ html:is(:lang(ar),:lang(hi)) .intro h1 {max-width:16ch}
 :root:not([data-preferred-platform]) .hero-actions [data-platform=macOS],
 [data-preferred-platform=macOS] .hero-actions [data-platform=macOS],
 [data-preferred-platform=iOS] .hero-actions [data-platform=iOS],
+[data-preferred-platform=android] .hero-actions [data-platform=android],
 [data-preferred-platform=chrome] .hero-actions [data-platform=chrome] {
   --button-background:var(--sc-accent);
   --button-hover:color-mix(in srgb,var(--sc-accent) 88%,var(--sc-ink));
