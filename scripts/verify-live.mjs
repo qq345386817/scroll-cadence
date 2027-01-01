@@ -48,6 +48,13 @@ if (release.android?.apk) {
     assert.equal(digest, release.android.sha256, 'Public Android APK checksum mismatch');
   });
 }
+if (release.windows?.exe) {
+  await retry(async () => {
+    const response = await get(release.windows.exe);
+    const digest = createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+    assert.equal(digest, release.windows.sha256, 'Public Windows EXE checksum mismatch');
+  });
+}
 await retry(async () => {
   const response = await fetch(origin + '/', { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
   assert.equal(response.status, 301);

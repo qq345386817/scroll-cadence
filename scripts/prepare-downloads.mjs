@@ -44,3 +44,6 @@ await prepareAsset('DMG', release.macOS.dmg, release.macOS.sha256, release.macOS
 if (release.android?.apk) {
   await prepareAsset('APK', release.android.apk, release.android.sha256, release.android.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.apk$/);
 }
+if (release.windows?.exe) {
+  await prepareAsset('EXE', release.windows.exe, release.windows.sha256, release.windows.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.exe$/);
+}

@@ -51,5 +51,19 @@
     "sha256": "88362eca468d11134d0295842a0dfe2b2e7413c71ee34616e5d42c23820d8926",
     "bytes": 1713345,
     "applicationId": "com.luopeike.scrollcadence.direct"
+  },
+  "windows": {
+    "status": "available",
+    "version": "1.2.0",
+    "build": "16",
+    "minimumOS": "10",
+    "architectures": [
+      "x86_64"
+    ],
+    "exe": "/downloads/ScrollCadence-1.2.0-setup.exe",
+    "portableURL": "https://github.com/qq345386817/scroll-cadence/releases/download/windows-v1.2.0-build16/ScrollCadence-1.2.0-portable.exe",
+    "artifactURL": "https://github.com/qq345386817/scroll-cadence/releases/download/windows-v1.2.0-build16/ScrollCadence-1.2.0-setup.exe",
+    "sha256": "3cbb7a59bf37b9698429551bb1e7e541d1c2338ce4d15449b7b399803156cbfe",
+    "bytes": 2318382
   }
 }

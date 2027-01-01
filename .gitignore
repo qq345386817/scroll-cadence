@@ -25,3 +25,5 @@
 *.zip
 *.apk
 *.aab
+*.exe
+*.msi
