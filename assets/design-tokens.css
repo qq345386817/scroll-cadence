@@ -24,6 +24,12 @@
   --sc-radius-10:10px;
   --sc-radius-16:16px;
   --sc-radius-22:22px;
+  --sc-ease-out:cubic-bezier(0.22,1,0.36,1);
+  --sc-ease-spring:cubic-bezier(0.34,1.36,0.64,1);
+  --sc-ease-in-out:cubic-bezier(0.65,0,0.35,1);
+  --sc-dur-fast:160ms;
+  --sc-dur-base:240ms;
+  --sc-dur-slow:340ms;
   --sc-font-sans:-apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --sc-font-zhhans:"PingFang SC", "PingFang TC", -apple-system, system-ui, sans-serif;
   --sc-font-zhhant:"PingFang TC", "PingFang SC", -apple-system, system-ui, sans-serif;
