@@ -47,7 +47,13 @@ function verifyExternalR2(label, urlString, expectedSha256) {
   console.log(`${label} is served directly from Cloudflare R2 (${url.href}).`);
 }
 
-await prepareAsset('DMG', release.macOS.dmg, release.macOS.sha256, release.macOS.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.dmg$/);
+if (release.macOS?.dmg) {
+  if (release.macOS.dmg.startsWith('https://')) {
+    verifyExternalR2('DMG', release.macOS.dmg, release.macOS.sha256);
+  } else {
+    await prepareAsset('DMG', release.macOS.dmg, release.macOS.sha256, release.macOS.artifactURL, /^\/downloads\/[A-Za-z0-9._-]+\.dmg$/);
+  }
+}
 if (release.android?.apk) {
   if (release.android.apk.startsWith('https://')) {
     verifyExternalR2('APK', release.android.apk, release.android.sha256);

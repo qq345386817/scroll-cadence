@@ -52,7 +52,7 @@ const faq = [
  ['How do I install the macOS app?', ['Open the downloaded DMG, drag ScrollCadence to Applications, then launch it and grant Accessibility access when prompted.']],
  ['Does ScrollCadence upload my reading activity?', ['Only scroll settings are saved locally. No account, analytics or content uploads. Manual scrolling or switching tabs pauses; resume when you return.']]
 ];
-if (release.macOS?.dmg) {
+if (release.macOS?.dmg?.startsWith('/downloads/')) {
  const dmg = release.macOS.dmg;
  if (!/^\/downloads\/[A-Za-z0-9._-]+\.dmg$/.test(dmg)) throw Error('Invalid release DMG path');
  await mkdir(out+'downloads', {recursive:true});
@@ -94,7 +94,7 @@ for (const locale of config.locales) for (const page of ['home','help','privacy'
  const header = `<header><div class="wrap nav"><a class="brand" href="${href('home')}">${mark}ScrollCadence</a><nav aria-label="${t('Main navigation')}">${page === 'home' ? `<a class="nav-demo" href="#demo">${t('Explore the controls')}</a>` : ''}${nav}</nav></div></header>`;
  const foot = `<footer class="wrap"><div class="privacy-line"><svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z"></path><path d="m8 12 3 3 5-6"></path></svg><div><strong>${t('Your page stays on your device.')}</strong><p>${t('No accounts. No analytics. Settings stored locally.')}</p></div></div><nav aria-label="${t('Footer navigation')}">${nav}</nav></footer>`;
  const install = (key, title, extra = '') => `<a class="link-button" data-platform="${key}" href="${esc(release[key].storeURL ?? release[key].appStoreURL ?? release[key].dmg ?? release[key].exe ?? release[key].apk)}"${extra}>${title}</a>`;
- const macDownload = install('macOS', t('Download standalone macOS app'), ' download');
+ const macDownload = install('macOS', t('Download standalone macOS app'), ' download rel="noopener"');
  const windowsDownload = release.windows?.exe ? install('windows', t('Download for Windows'), ' download rel="noopener"') : '';
  const windowsPortable = release.windows?.portableURL ? `<a class="link-button" href="${esc(release.windows.portableURL)}" download rel="noopener">${t('Download Windows portable EXE')}</a>` : '';
  const androidDownload = release.android?.apk ? install('android', t('Download Android APK'), ' download rel="noopener"') : '';

@@ -48,7 +48,8 @@ for (const { id } of config.locales) {
     if (!page) {
       assert.equal((html.match(/<details><summary>/g) || []).length, 8, 'Eight expandable FAQ answers');
       const software = schema['@graph'].find(item => item['@type'] === 'SoftwareApplication');
-      assert.equal(software.downloadUrl, release.origin + release.macOS.dmg);
+      assert.equal(software.downloadUrl, new URL(release.macOS.dmg, release.origin).href);
+      assert(html.includes(`href="${release.macOS.dmg}"`));
       assert(!software.aggregateRating, 'No invented ratings');
       assert.equal(software.softwareVersion, release.version);
       const ios = schema['@graph'].find(item => item['@id'] === release.origin + '/#ios-safari');
@@ -123,14 +124,25 @@ for (const file of await readdir(new URL('public/', root))) {
   assert.equal(await readFile(new URL(`dist/${file}`, root), 'utf8'), await readFile(new URL(`public/${file}`, root), 'utf8'));
 }
 const expectedDownloads = [
-  release.macOS.dmg.split('/').pop(),
+  ...(release.macOS?.dmg?.startsWith('/downloads/') ? [release.macOS.dmg.split('/').pop()] : []),
   ...(release.android?.apk?.startsWith('/downloads/') ? [release.android.apk.split('/').pop()] : []),
   ...(release.windows?.exe?.startsWith('/downloads/') ? [release.windows.exe.split('/').pop()] : []),
 ].sort();
-assert.deepEqual((await readdir(new URL('dist/downloads/', root))).sort(), expectedDownloads, 'Publish only the configured local downloads');
-const dmg = await readFile(new URL('dist' + release.macOS.dmg, root));
-assert.equal(dmg.byteLength, release.macOS.bytes, 'Displayed DMG size matches the download');
-assert.equal(createHash('sha256').update(dmg).digest('hex'), release.macOS.sha256, 'Download matches the published checksum');
+let actualDownloads = [];
+try { actualDownloads = (await readdir(new URL('dist/downloads/', root))).sort(); }
+catch (error) { if (error.code !== 'ENOENT') throw error; }
+assert.deepEqual(actualDownloads, expectedDownloads, 'Publish only the configured local downloads');
+if (release.macOS?.dmg) {
+  if (release.macOS.dmg.startsWith('https://')) {
+    assert(release.macOS.dmg.startsWith('https://dl.scroll-cadence.luopeike.com/'), 'macOS DMG must be hosted on R2 custom domain');
+    assert.match(release.macOS.sha256, /^[a-f0-9]{64}$/);
+    assert(release.macOS.bytes > 0);
+  } else {
+    const dmg = await readFile(new URL('dist' + release.macOS.dmg, root));
+    assert.equal(dmg.byteLength, release.macOS.bytes, 'Displayed DMG size matches the download');
+    assert.equal(createHash('sha256').update(dmg).digest('hex'), release.macOS.sha256, 'Download matches the published checksum');
+  }
+}
 if (release.android?.apk) {
   if (release.android.apk.startsWith('https://')) {
     assert(release.android.apk.startsWith('https://dl.scroll-cadence.luopeike.com/'), 'Android APK must be hosted on R2 custom domain');

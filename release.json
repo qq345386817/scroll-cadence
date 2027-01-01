@@ -1,23 +1,25 @@
 {
-  "version": "1.0.1",
+  "version": "1.2.0",
   "origin": "https://scroll-cadence.luopeike.com",
   "legacyDownloads": {
     "/downloads/ScrollCadence-1.0.0.dmg": "https://github.com/qq345386817/scroll-cadence/releases/download/desktop-v1.0.0-build10/ScrollCadence-1.0.0.dmg",
+    "/downloads/ScrollCadence-1.0.1.dmg": "https://github.com/qq345386817/scroll-cadence/releases/download/desktop-v1.0.1-build12/ScrollCadence-1.0.1.dmg",
+    "/downloads/ScrollCadence-1.2.0.dmg": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0.dmg",
     "/downloads/ScrollCadence-1.2.0.apk": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0.apk",
     "/downloads/ScrollCadence-1.2.0-setup.exe": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0-setup.exe"
   },
   "macOS": {
-    "dmg": "/downloads/ScrollCadence-1.0.1.dmg",
-    "sha256": "658897c6652b31395e8816346c6cac5a50c669c1e224456ca9bc72284b7f4f35",
-    "artifactURL": "https://github.com/qq345386817/scroll-cadence/releases/download/desktop-v1.0.1-build12/ScrollCadence-1.0.1.dmg",
+    "dmg": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-1.2.0.dmg",
+    "latestURL": "https://dl.scroll-cadence.luopeike.com/ScrollCadence-latest.dmg",
+    "sha256": "4f16934c3f5b0fec3b3d4466ad12a1c1a03e93525f324e95c2cf8d2119c86909",
     "architectures": [
       "arm64",
       "x86_64"
     ],
     "notarized": true,
-    "build": "12",
+    "build": "21",
     "bundleIdentifier": "com.luopeike.ScrollCadence.Desktop",
-    "bytes": 3139722
+    "bytes": 3771950
   },
   "iOS": {
     "status": "available",
@@ -30,8 +32,7 @@
     "status": "available",
     "appStoreURL": "https://apps.apple.com/app/id6827527960",
     "bundleIdentifier": "com.luopeike.ScrollCadence",
-    "version": "1.1.1",
-    "pendingVersion": "1.1.2"
+    "version": "1.1.2"
   },
   "chrome": {
     "status": "available",
